@@ -1,4 +1,4 @@
-Welcome to the mReliability wiki! Below you will find information about different indices of inter-observer reliability.
+Welcome to the mReliability wiki! Below you will find information about different indices of inter-observer reliability, including equivalent formulations with different names and links to functions.
 
 #### Category-based approaches
 The following seven indices are equivalent and can be calculated using [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) or [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m).
