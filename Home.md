@@ -2,7 +2,9 @@ Welcome to the mReliability wiki! Below you will find information about differen
 
 ## Category-based approaches
 #### Bennett et al.'s (1954) S index
-This index can be calculated using [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) or [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m).
+This index can be calculated using the [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) and [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) functions.
+
+More information about its assumptions, as well as its equivalent forms, can be found at the [S index]() page.
 
 It is also equivalent to:
 * [G] Guilford's (1963) G
