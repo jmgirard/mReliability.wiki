@@ -2,12 +2,12 @@ Welcome to the mReliability wiki! Below you will find information about the indi
 
 ## Category-based approaches
 #### Bennett et al.'s (1954) S index
-This index can be calculated using the [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) and [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) functions. More information about its assumptions, usage, and equivalent forms can be found at the [S index](https://github.com/jmgirard/mReliability/wiki/S-index) page.
-
-#### Guttman's (1946) Rho coefficient
-This index...
+This is the recommended category-based index. It can be calculated using the [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) and [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) functions. More information about its assumptions, usage, and equivalent forms can be found at the [S index](https://github.com/jmgirard/mReliability/wiki/S-index) page.
 
 #### Perrault & Leigh's (1989) I_r coefficient
+This index...
+
+#### Guttman's (1946) Rho coefficient
 This index...
 
 ## Distribution-based approaches
