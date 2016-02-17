@@ -1,22 +1,18 @@
-Welcome to the mReliability wiki! Below you will find information about different indices of inter-observer reliability, including equivalent formulations with different names and links to functions.
+Welcome to the mReliability wiki! Below you will find information about the indices of inter-observer reliability that are included in mReliability. They are organized by type of approach.
 
 ## Category-based approaches
 #### Bennett et al.'s (1954) S index
-This index can be calculated using the [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) and [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) functions.
+This index can be calculated using the [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) and [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) functions. More information about its assumptions, as well as its equivalent forms, can be found at the [S index]() page.
 
-More information about its assumptions, as well as its equivalent forms, can be found at the [S index]() page.
+#### Guttman's (1946) Rho coefficient
+This index...
 
-It is also equivalent to:
-* [G] Guilford's (1963) G
-* [RE] Maxwell's (1977) Random error coefficient of agreement
-* [C] Janson & Vegelius's (1979) C coefficient
-* [k_n] Brennan & Prediger's (1981) Free marginal kappa coefficient
-* [PABAK] Byrt et al.'s (1993) Prevalence and bias adjusted kappa coefficient
-* [Pi_R] Potter & Levine-Donnerstein's (1999) Redefined pi coefficient
+#### Perrault & Leigh's (1989) I_r coefficient
+This index...
 
-#### Average distribution-based indices
-These indices can be calculated using [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m) or FULL_PI.
-* [Pi] Scott's (1955) Pi coefficient
+## Distribution-based approaches
+#### Scott's (1955) Pi coefficient
+This index can be calculated using the [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m) and [FULL_PI]() functions.
 * [K_R] Siegel & Castellan's (1988) Revised kappa coefficient
 * [BAK] Byrt et al.'s (1993) Bias Adjusted kappa coefficient
 
