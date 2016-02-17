@@ -5,10 +5,10 @@ Welcome to the mReliability wiki! Below you will find information about the indi
 The [[S index]] is a chance-adjusted index that adopts a category-based approach to estimating chance agreement. It can be calculated using the [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) and [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) functions.
 
 #### Scott's Pi coefficient
-The [[Pi coefficient]] is a chance-adjusted index that adopts a distribution-based approach to estimating chance agreement. It can be calculated using the [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m) and [FULL_PI]() functions.
+The [[Pi coefficient]] is a chance-adjusted index that adopts an average distribution-based approach to estimating chance agreement. It can be calculated using the [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m) and [FULL_PI]() functions.
 
 #### Cohen's Kappa coefficient
-The [[Kappa coefficient]] is a chance-adjusted index that adopts a distribution-based approach to estimating chance agreement. It can be calculated using the [FAST_KAPPA](https://github.com/jmgirard/mReliability/blob/master/FAST_KAPPA.m) and [FULL_KAPPA]() functions.
+The [[Kappa coefficient]] is a chance-adjusted index that adopts an individual distribution-based approach to estimating chance agreement. It can be calculated using the [FAST_KAPPA](https://github.com/jmgirard/mReliability/blob/master/FAST_KAPPA.m) and [FULL_KAPPA]() functions.
 
 #### Krippendorff's Alpha coefficient
-The [[Alpha coefficient]] is a chance-adjusted index that adopts a distribution-based approach to estimating chance agreement. It can be calculated using the [FAST_ALPHAK](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAK.m) and [FULL_ALPHAK]() functions.
+The [[Alpha coefficient]] is a chance-adjusted index that adopts an average distribution-based approach to estimating chance agreement and adjusts for sample size. It can be calculated using the [FAST_ALPHAK](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAK.m) and [FULL_ALPHAK]() functions.
