@@ -2,10 +2,10 @@ Welcome to the mReliability wiki! Below you will find information about the indi
 
 ## Indexes of Reliability for Categorical Measurements
 #### Bennett et al.'s (1954) S index
-The [[S index]] is a chance-adjusted index that estimates chance agreement using a category-based approach. It can be calculated using the [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) and [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) functions.
+The [[S index]] is a chance-adjusted index that adopts a category-based approach to estimating chance agreement. It can be calculated using the [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) and [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) functions.
 
 #### Scott's (1955) Pi coefficient
-The [[Pi coefficient]] estimates chance agreement using a distribution-based approach. It can be calculated using the [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m) and [FULL_PI]() functions.
+The [[Pi coefficient]] is a chance-adjusted index that adopts a distribution-based approach to estimating chance agreement. It can be calculated using the [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m) and [FULL_PI]() functions.
 
 #### Cohen's (1960) Kappa coefficient
 This index can be calculated using the [FAST_KAPPA](https://github.com/jmgirard/mReliability/blob/master/FAST_KAPPA.m) and [FULL_KAPPA]() functions. More information about its assumptions, usage, and equivalent forms can be found at the [[Kappa coefficient]] page.
