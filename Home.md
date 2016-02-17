@@ -1,7 +1,7 @@
 Welcome to the mReliability wiki! Below you will find information about different indices of inter-observer reliability, including equivalent formulations with different names and links to functions.
 
 #### Category-based approaches
-The following 7 indices are equivalent and can be calculated using [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) or [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m).
+These indices can be calculated using [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) or [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m).
 * [S] Bennett et al.'s (1954) S score
 * [G] Guilford's (1963) G
 * [RE] Maxwell's (1977) Random error coefficient of agreement
@@ -11,12 +11,12 @@ The following 7 indices are equivalent and can be calculated using [FAST_S](http
 * [Pi_R] Potter & Levine-Donnerstein's (1999) Redefined pi coefficient
 
 #### Average distribution-based approaches
-The following 3 indices are equivalent and can be calculated using [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m) or FULL_PI.
+These indices can be calculated using [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m) or FULL_PI.
 * [Pi] Scott's (1955) Pi coefficient
 * [K_R] Siegel & Castellan's (1988) Revised kappa coefficient
 * [BAK] Byrt et al.'s (1993) Bias Adjusted kappa coefficient
 
 #### Individual distribution-based approaches
-The following 2 indices are equivalent and can be calculated using [FAST_KAPPA](https://github.com/jmgirard/mReliability/blob/master/FAST_KAPPA.m) or FULL_KAPPA.
+These indices can be calculated using [FAST_KAPPA](https://github.com/jmgirard/mReliability/blob/master/FAST_KAPPA.m) or FULL_KAPPA.
 * [Kappa] Cohen's (1960) Kappa coefficient
 * [A_2] Rogot & Goldberg's (1966) A2 coefficient
