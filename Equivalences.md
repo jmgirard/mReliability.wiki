@@ -7,10 +7,12 @@
 * [k_n] Brennan & Prediger's (1981) Free marginal kappa coefficient
 * [PABAK] Byrt et al.'s (1993) Prevalence and bias adjusted kappa coefficient
 * [Pi_R] Potter & Levine-Donnerstein's (1999) Redefined pi coefficient
+
 #### Average distribution-based approaches
 * [Pi] Scott's (1955) Pi coefficient
 * [K_R] Siegel & Castellan's (1988) Revised kappa coefficient
 * [BAK] Byrt et al.'s (1993) Bias Adjusted kappa coefficient
+
 #### Individual distribution-based approaches
 * [Kappa] Cohen's (1960) Kappa coefficient
 * [A_2] Rogot & Goldberg's (1966) A2 coefficient
