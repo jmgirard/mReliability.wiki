@@ -1,8 +1,8 @@
-Welcome to the mReliability wiki! Below you will find information about the indices of inter-observer reliability that are included in mReliability. They are organized by type of approach.
+Welcome to the mReliability wiki! Below you will find information about the indices of inter-observer reliability that are included in mReliability. They are organized by type.
 
-## Category-based approaches
+## Indexes of Reliability for Categorical Measurements
 #### Bennett et al.'s (1954) S index
-This index can be calculated using the [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) and [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) functions. More information about its assumptions, usage, and equivalent forms can be found at the [[S index]] page.
+The [[S index]] index estimates chance agreement using a category-based approach. It can be calculated using the [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) and [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) functions.
 
 ## Distribution-based approaches
 #### Scott's (1955) Pi coefficient
