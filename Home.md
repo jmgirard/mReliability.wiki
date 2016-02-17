@@ -8,7 +8,7 @@ The [[S index]] is a chance-adjusted index that adopts a category-based approach
 The [[Pi coefficient]] is a chance-adjusted index that adopts a distribution-based approach to estimating chance agreement. It can be calculated using the [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m) and [FULL_PI]() functions.
 
 #### Cohen's (1960) Kappa coefficient
-This index can be calculated using the [FAST_KAPPA](https://github.com/jmgirard/mReliability/blob/master/FAST_KAPPA.m) and [FULL_KAPPA]() functions. More information about its assumptions, usage, and equivalent forms can be found at the [[Kappa coefficient]] page.
+The [[Kappa coefficient]] is a chance-adjusted index that adopts a distribution-based approach to estimating chance agreement. It can be calculated using the [FAST_KAPPA](https://github.com/jmgirard/mReliability/blob/master/FAST_KAPPA.m) and [FULL_KAPPA]() functions.
 
 #### Krippendorff's Alpha
 This index can be calculated using [FAST_ALPHAK](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAK.m) or [FULL_ALPHAK]().
