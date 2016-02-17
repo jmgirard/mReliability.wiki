@@ -1,0 +1,1 @@
+Krippendorff, K. (1980). Content analysis: An introduction to its methodology (1st ed.). Newbury Park, CA: Sage Publications.
