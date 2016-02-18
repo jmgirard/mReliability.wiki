@@ -17,5 +17,5 @@ The [[Alpha coefficient]] is a chance-adjusted index that adopts an average dist
 The [[Pi coefficient]] is a chance-adjusted index that adopts an average distribution-based approach to estimating chance agreement. It can be calculated using the [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m) and [FULL_PI]() functions.
 
 ## Indexes for Dimensional Measurements
-#### McGraw & Wong's Intraclass Correlation Coefficients
-The [[ICC coefficients]] are...
+#### McGraw & Wong's Intraclass Correlation Coefficient
+The [[Intraclass correlation coefficient]] (ICC) is a measure of...
