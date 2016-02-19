@@ -11,7 +11,7 @@ The [[Kappa coefficient]] is a chance-adjusted index that adopts an individual d
 The [[AC coefficient]] is a chance-adjusted index that adopts an average distribution-based approach to estimating chance agreement with dichotomous data and a hybrid category/distribution-based approach to estimating chance agreement with polychotomous data. It can be calculated using the [FAST_AC](https://github.com/jmgirard/mReliability/blob/master/FAST_AC.m) and [FULL_AC](https://github.com/jmgirard/mReliability/blob/master/FULL_AC.m) functions.
 
 #### Krippendorff's Alpha coefficient
-The [[Alpha coefficient]] is a chance-adjusted index that adopts an average distribution-based approach to estimating chance agreement and adjusts for sample size. It can be calculated using the [FAST_ALPHAK](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAK.m) and [FULL_ALPHAK]() functions.
+The [[Krippendorff's alpha coefficient]] is a chance-adjusted index that adopts an average distribution-based approach to estimating chance agreement and adjusts for sample size. It can be calculated using the [FAST_ALPHAK](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAK.m) and [FULL_ALPHAK]() functions.
 
 #### Scott's Pi coefficient
 The [[Pi coefficient]] is a chance-adjusted index that adopts an average distribution-based approach to estimating chance agreement. It can be calculated using the [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m) and [FULL_PI]() functions.
