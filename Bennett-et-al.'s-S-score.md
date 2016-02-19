@@ -1,5 +1,5 @@
 #### Information
-The S score is a chance-adjusted index of reliability for categorical measurements. It estimates chance agreement using a category-based approach. Specifically, it estimates the probability of observers agreeing at random as the inverse of the number of categories.
+The S score is a chance-adjusted index of reliability for categorical measurements. It estimates chance agreement using a category-based approach. Specifically, it estimates the probability of observers agreeing at random as the inverse of the number of possible categories. It thus assumes that observers have an equal chance of selecting any given category at random.
 
 #### Functions
 * [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m)
