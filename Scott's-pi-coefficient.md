@@ -35,6 +35,7 @@ Use these formulas with two raters and two categories (dichotomous).
 ![Contingency Table](http://i.imgur.com/jwLTb6f.png)
 
 #### Generalized Formulas
+Coming soon...
 
 #### References
 1. Scott, W. A. (1955). Reliability of content analysis: The case of nominal scaling. _Public Opinion Quarterly, 19_(3), 321–325.
