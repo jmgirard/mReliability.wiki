@@ -12,7 +12,7 @@ The S score is a chance-adjusted index of reliability for categorical measuremen
 
 ![Standard formulas for the S score](http://i.imgur.com/W5kxuJs.png)
 
-The standard formulas can only be used with nominal coding from two observers with no missing data.
+Standard formulas are to be used with nominal coding from two observers and no missing data.
 
 ![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
 
@@ -29,7 +29,7 @@ The standard formulas can only be used with nominal coding from two observers wi
 
 ![Extended formulas for the S score](http://i.imgur.com/kOkB5hT.png)
 
-The extended formulas can be used with polychotomous coding from multiple observers with missing data allowed. 
+Extended formulas are to be used with polychotomous coding from multiple observers. 
 
 ![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
 
