@@ -2,9 +2,15 @@
 The S score is a chance-adjusted index of reliability for categorical measurements. It estimates chance agreement using a category-based approach. Specifically, it estimates the probability of observers agreeing at random as the inverse of the number of possible categories. It thus assumes that observers have an equal chance of selecting any given category at random.
 
 #### Functions
-* [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) %Calculates the S score for two observers
-* [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) %Calculates the fully generalized S score
+* [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) %Calculates the standard S score
+* [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) %Calculates the generalized S score
 
+#### Standard Formulas (r=2, q=2, nominal)
+![Standard formulas for the S score](http://i.imgur.com/DuFmcKC.png)
+#### Extended Formulas (r>2, q>2, nominal)
+![Extended formulas for the S score](http://i.imgur.com/wLeE3Nd.png)
+#### Generalized Formulas (r>2, q>2, weighted)
+![Generalized formulas for the S score](http://i.imgur.com/WKR4oKP.png)
 #### Equivalents
 * [G] Guilford's (1963) G coefficient
 * [RE] Maxwell's (1977) Random error coefficient of agreement
