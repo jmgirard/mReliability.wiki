@@ -24,13 +24,15 @@ Use these formulas with two observers and two categories (dichotomous).
 
 ![p_c](http://i.imgur.com/Ky10akA.png) is percent chance agreement
 
-![f_1](http://i.imgur.com/ZELISpS.png) is the number of items rater 1 assigned to the first category
+![f_1](http://i.imgur.com/ZELISpS.png) is the number of items rater A assigned to category 1
 
-![f_2](http://i.imgur.com/7ZybiK6.png) is the number of items rater 1 assigned to the second category
+![f_2](http://i.imgur.com/7ZybiK6.png) is the number of items rater A assigned to category 2
 
-![g_1](http://i.imgur.com/7yBvf2s.png) is the number of items rater 2 assigned to the first category
+![g_1](http://i.imgur.com/7yBvf2s.png) is the number of items rater B assigned to category 1
 
-![g_2](http://i.imgur.com/DComozk.png) is the number of items rater 2 assigned to the second category
+![g_2](http://i.imgur.com/DComozk.png) is the number of items rater 2 assigned to category 2
+
+![Contingency Table](http://i.imgur.com/jwLTb6f.png)
 
 #### Generalized Formulas
 
