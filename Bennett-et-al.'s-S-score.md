@@ -16,11 +16,11 @@ Use these formulas with two observers and two categories (dichotomous).
 
 ![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
 
-![a](http://i.imgur.com/Ky10akA.png) is the number of items both raters assigned to the first category
+![a](http://i.imgur.com/2b0x0r1.png) is the number of items both raters assigned to the first category
 
-![d](http://i.imgur.com/Ky10akA.png) is the number of items both raters assigned to the second category
+![d](http://i.imgur.com/Q8l80mD.png) is the number of items both raters assigned to the second category
 
-![n](http://i.imgur.com/Ky10akA.png) is the total number of items
+![n](http://i.imgur.com/DbjBwBh.png) is the total number of items
 
 ![p_c](http://i.imgur.com/Ky10akA.png) is percent chance agreement
 
