@@ -62,9 +62,15 @@ Use these formulas with multiple observers, multiple categories, and any [[weigh
 
 ![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
 
+![r_i](http://i.imgur.com/ytPAYtb.png) is the number of observers that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
+
 ![r_ik](http://i.imgur.com/DYjTS0U.png) is the number of observers that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![k](http://i.imgur.com/PvlzGpA.png)
 
-![r_i](http://i.imgur.com/ytPAYtb.png) is the number of observers that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
+![w_kl](http://i.imgur.com/x88isgZ.png) is the weight associated with two observers assigning an item to categories ![k](http://i.imgur.com/PvlzGpA.png) and ![l](http://i.imgur.com/hy18WYL.png)
+
+![r_il](http://i.imgur.com/Flr7Kur.png) is the number of observers that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![l](http://i.imgur.com/hy18WYL.png)
+
+![rstar_{ik}](http://i.imgur.com/e73r92k.png) is the weighted sum of the ![r_il](http://i.imgur.com/Flr7Kur.png) for all categories
 
 #### Equivalents
 * [G] Guilford's (1963) G coefficient
