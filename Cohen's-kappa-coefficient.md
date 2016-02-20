@@ -5,7 +5,7 @@ Coming soon...
 * [FAST_KAPPA](https://github.com/jmgirard/mReliability/blob/master/FAST_KAPPA.m) %Calculates the simplified kappa coefficient
 * FULL_KAPPA %Calculates the generalized kappa coefficient
 
-#### Simplified Formula
+#### Simplified Formulas
 ![kappa](http://i.imgur.com/xX1DFVp.png)
 
 ![kappa](http://i.imgur.com/sAr4vLZ.png)
@@ -30,7 +30,7 @@ Use these formulas with two observers and two categories (dichotomous).
 
 ![Contingency Table](http://i.imgur.com/jwLTb6f.png)
 
-#### Generalized Formula
+#### Generalized Formulas
 ![kappa](http://i.imgur.com/c6LRZyp.png)
 
 ![kappa](http://i.imgur.com/GN90ZSq.png)
