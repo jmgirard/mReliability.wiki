@@ -16,6 +16,28 @@ Coming soon...
 
 ![pi](http://i.imgur.com/Y5c7Kew.png)
 
+Use these formulas with two raters and two categories (dichotomous).
+
+![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
+
+![a](http://i.imgur.com/2b0x0r1.png) is the number of items both raters assigned to the first category
+
+![d](http://i.imgur.com/Q8l80mD.png) is the number of items both raters assigned to the second category
+
+![n](http://i.imgur.com/DbjBwBh.png) is the total number of items
+
+![f_1](http://i.imgur.com/ZELISpS.png) is the number of items rater A assigned to category 1
+
+![f_2](http://i.imgur.com/7ZybiK6.png) is the number of items rater A assigned to category 2
+
+![g_1](http://i.imgur.com/7yBvf2s.png) is the number of items rater B assigned to category 1
+
+![g_2](http://i.imgur.com/DComozk.png) is the number of items rater B assigned to category 2
+
+![p_c](http://i.imgur.com/Ky10akA.png) is percent chance agreement
+
+![Contingency Table](http://i.imgur.com/jwLTb6f.png)
+
 #### Generalized Formulas
 
 #### Original References
