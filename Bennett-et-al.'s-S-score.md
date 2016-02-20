@@ -12,7 +12,7 @@ The S score is a chance-adjusted index of reliability for categorical measuremen
 
 ![Standard formulas for the S score](http://i.imgur.com/W5kxuJs.png)
 
-Standard formulas are to be used with nominal coding from two observers and no missing data.
+Standard formulas can be used with two observers, any number of categories, and a nominal scale.
 
 ![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
 
@@ -29,7 +29,7 @@ Standard formulas are to be used with nominal coding from two observers and no m
 
 ![Extended formulas for the S score](http://i.imgur.com/kOkB5hT.png)
 
-Extended formulas are to be used with polychotomous coding from multiple observers. 
+Extended formulas can be used with any number of observers, any number of categories, and a nominal scale.
 
 ![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
 
@@ -44,7 +44,27 @@ Extended formulas are to be used with polychotomous coding from multiple observe
 ![r_i](http://i.imgur.com/ytPAYtb.png) is the number of observers that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
 
 #### Generalized Formulas
-![Generalized formulas for the S score](http://i.imgur.com/WKR4oKP.png)
+![Generalized formulas for the S score](http://i.imgur.com/i37NaI0.png)
+
+![Generalized formulas for the S score](http://i.imgur.com/s7cBzvp.png)
+
+![Generalized formulas for the S score](http://i.imgur.com/e2o6YBK.png)
+
+![Generalized formulas for the S score](http://i.imgur.com/lZ9Wiu1.png)
+
+Generalized formulas can be used with any number of observers, any number of categories, and any [[weighting scheme]].
+
+![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
+
+![p_c](http://i.imgur.com/Ky10akA.png) is percent chance agreement
+
+![n'](http://i.imgur.com/7QJesLV.png) is the number of items that were coded by two or more observers
+
+![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
+
+![r_ik](http://i.imgur.com/DYjTS0U.png) is the number of observers that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![k](http://i.imgur.com/PvlzGpA.png)
+
+![r_i](http://i.imgur.com/ytPAYtb.png) is the number of observers that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
 
 #### Equivalents
 * [G] Guilford's (1963) G coefficient
