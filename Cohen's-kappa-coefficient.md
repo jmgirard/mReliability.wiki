@@ -63,6 +63,8 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 
 ![n_g](http://i.imgur.com/d4G2cjf.png) is the number of items that rater ![g](http://i.imgur.com/ONT5NZB.png) assigned to any category
 
+![r](http://i.imgur.com/dfUuvFp.png) is the number of raters
+
 #### Chronological References
 1. Cohen, J. (1960). A coefficient of agreement for nominal scales. _Educational and Psychological Measurement, 20_(1), 37–46.
 1. Rogot, E., & Goldberg, I. D. (1966). A proposed index for measuring agreement in test-retest studies. _Journal of Chronic Diseases, 19_(9), 991–1006.
