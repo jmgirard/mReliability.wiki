@@ -73,17 +73,17 @@ Use these formulas with multiple observers, multiple categories, and any [[weigh
 ![rstar_{ik}](http://i.imgur.com/e73r92k.png) is the weighted sum of the ![r_il](http://i.imgur.com/Flr7Kur.png) for all categories
 
 #### Equivalents
-Guilford's ![G](http://i.imgur.com/sQ065PS.png) coefficient 
+1. Guilford, J. P. (1963). Preparation of item scores for the correlations between persons in a Q factor analysis. _Educational and Psychological Measurement, 23_(1), 13–22.
 
-Maxwell's ![RE](http://i.imgur.com/O6ISEh3.png) coefficient (Random Error)
+1. Maxwell, A. E. (1977). Coefficients of agreement between observers and their interpretation. _The British Journal of Psychiatry, 130_, 79–83.
 
-Janson & Vegelius's ![C](http://i.imgur.com/6okHYuZ.png) coefficient
+1. Janson, S., & Vegelius, J. (1979). On generalizations of the G index and the phi coefficient to nominal scales. _Multivariate Behavioral Research, 14_(2), 255–269.
 
-Brennan & Prediger's ![k_n](http://i.imgur.com/47vkFtl.png) coefficient (Free marginal kappa)
+1. Brennan, R. L., & Prediger, D. J. (1981). Coefficient Kappa: Some uses, misuses, and alternatives. _Educational and Psychological Measurement, 41_(3), 687–699.
 
-Byrt et al.'s ![PABAK](http://i.imgur.com/jMzkWnL.png) coefficient (Prevalence and bias adjusted kappa)
+1. Byrt, T., Bishop, J., & Carlin, J. B. (1993). Bias, prevalence and kappa. _Journal of Clinical Epidemiology, 46_, 423–429.
 
-Potter & Levine-Donnerstein's ![Pi_R](http://i.imgur.com/Of6fpol.png) coefficient (Redefined pi)
+1. Potter, W. J., & Levine-Donnerstein, D. (1999). Rethinking validity and reliability in content analysis. _Journal of Applied Communication Research, 27_(3), 258–284.
 
 #### References
 * Bennett, E. M., Alpert, R., & Goldstein, A. C. (1954). Communication through limited response questioning. _The Public Opinion Quarterly, 18_(3), 303–308.
