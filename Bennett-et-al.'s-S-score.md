@@ -5,13 +5,29 @@ The S score is a chance-adjusted index of reliability for categorical measuremen
 * [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) %Calculates the standard S score
 * [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) %Calculates the generalized S score
 
-#### Standard Formulas (r=2, q>2, nominal)
-![Standard formulas for the S score](http://i.imgur.com/DuFmcKC.png)
+#### Standard Formulas
+![Standard formulas for the S score](http://i.imgur.com/MYVZvxi.png)
 
-The standard formulas can only be used with nominal coding from two observers with no missing data. p_o is percent observed agreement, p_c is percent chance agreement, q is the total number of categories, and p_kk is the percentage of items that both coders assigned to category k.
+![Standard formulas for the S score](http://i.imgur.com/q8g3cTR.png)
 
-#### Extended Formulas (r>2, q>2, nominal)
-![Extended formulas for the S score](http://i.imgur.com/wLeE3Nd.png)
+![Standard formulas for the S score](http://i.imgur.com/W5kxuJs.png)
+
+The standard formulas can only be used with nominal coding from two observers with no missing data.
+
+![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
+
+![p_c](http://i.imgur.com/Ky10akA.png) is percent chance agreement
+
+![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
+
+![p_kk](http://i.imgur.com/SVgXjYy.png) is the percentage of items that both observers assigned to category ![k](http://i.imgur.com/PvlzGpA.png)
+
+#### Extended Formulas
+![Extended formulas for the S score](http://i.imgur.com/U6zsQRo.png)
+
+![Extended formulas for the S score](http://i.imgur.com/NkTb2O6.png)
+
+![Extended formulas for the S score](http://i.imgur.com/kOkB5hT.png)
 
 The extended formulas can be used with polychotomous coding from multiple observers with missing data allowed. 
 
@@ -23,11 +39,11 @@ The extended formulas can be used with polychotomous coding from multiple observ
 
 ![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
 
-![r_ik](http://i.imgur.com/DYjTS0U.png) is the number of observers that assigned item _i_ to category _k_
+![r_ik](http://i.imgur.com/DYjTS0U.png) is the number of observers that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![k](http://i.imgur.com/PvlzGpA.png)
 
-![r_i](http://i.imgur.com/ytPAYtb.png) is the number of observers that assigned item _i_ to any category
+![r_i](http://i.imgur.com/ytPAYtb.png) is the number of observers that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
 
-#### Generalized Formulas (r>2, q>2, weighted)
+#### Generalized Formulas
 ![Generalized formulas for the S score](http://i.imgur.com/WKR4oKP.png)
 
 #### Equivalents
