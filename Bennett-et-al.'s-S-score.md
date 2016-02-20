@@ -52,7 +52,7 @@ Use these formulas with multiple observers, multiple categories, and a nominal s
 
 ![Generalized formulas for the S score](http://i.imgur.com/lZ9Wiu1.png)
 
-Generalized formulas can be used with any number of observers, any number of categories, and any [[weighting scheme]].
+Use these formulas with multiple observers, multiple categories, and any [[weighting scheme]].
 
 ![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
 
