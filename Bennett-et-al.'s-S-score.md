@@ -14,15 +14,11 @@ The S score is one of the [[chance-adjusted indexes]] of reliability for categor
 
 Use these formulas with two raters and two categories (dichotomous).
 
-![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
-
 ![a](http://i.imgur.com/2b0x0r1.png) is the number of items both raters assigned to category 1
 
 ![d](http://i.imgur.com/Q8l80mD.png) is the number of items both raters assigned to category 2
 
 ![n](http://i.imgur.com/DbjBwBh.png) is the total number of items rated by both raters
-
-![p_c](http://i.imgur.com/Ky10akA.png) is percent chance agreement
 
 ![Contingency Table](http://i.imgur.com/jwLTb6f.png)
 
@@ -37,10 +33,6 @@ Use these formulas with two raters and two categories (dichotomous).
 
 Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]].
 
-![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
-
-![p_c](http://i.imgur.com/Ky10akA.png) is percent chance agreement
-
 ![n'](http://i.imgur.com/7QJesLV.png) is the number of items that were coded by two or more raters
 
 ![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
@@ -52,8 +44,6 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 ![w_kl](http://i.imgur.com/x88isgZ.png) is the weight associated with two raters assigning an item to categories ![k](http://i.imgur.com/PvlzGpA.png) and ![l](http://i.imgur.com/hy18WYL.png)
 
 ![r_il](http://i.imgur.com/Flr7Kur.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![l](http://i.imgur.com/hy18WYL.png)
-
-![rstar_{ik}](http://i.imgur.com/e73r92k.png) is the weighted sum of the ![r_il](http://i.imgur.com/Flr7Kur.png) for all categories
 
 #### Original References
 * Bennett, E. M., Alpert, R., & Goldstein, A. C. (1954). Communication through limited response questioning. _The Public Opinion Quarterly, 18_(3), 303–308.
