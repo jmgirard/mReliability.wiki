@@ -35,6 +35,19 @@ Use these formulas with two observers and two categories (dichotomous).
 ![Contingency Table](http://i.imgur.com/jwLTb6f.png)
 
 #### Generalized Formulas
+![kappa](http://i.imgur.com/c6LRZyp.png)
+
+![kappa](http://i.imgur.com/GN90ZSq.png)
+
+![kappa](http://i.imgur.com/IjSPFoJ.png)
+
+![kappa](http://i.imgur.com/aChEZ5e.png)
+
+![kappa](http://i.imgur.com/zwMYVKB.png)
+
+![kappa](http://i.imgur.com/NvTNJJv.png)
+
+![kappa](http://i.imgur.com/zX4AAf4.png)
 
 
 #### Original References
