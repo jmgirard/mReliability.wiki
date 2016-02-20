@@ -5,12 +5,19 @@ The S score is a chance-adjusted index of reliability for categorical measuremen
 * [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) %Calculates the standard S score
 * [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) %Calculates the generalized S score
 
-#### Standard Formulas (r=2, q=2, nominal)
+#### Standard Formulas (r=2, q>2, nominal)
 ![Standard formulas for the S score](http://i.imgur.com/DuFmcKC.png)
+
+The standard formulas can only be used with nominal coding from two observers with no missing data. p_o is percent observed agreement, p_c is percent chance agreement, q is the total number of categories, and p_kk is the percentage of items that both coders assigned to category k.
+
 #### Extended Formulas (r>2, q>2, nominal)
 ![Extended formulas for the S score](http://i.imgur.com/wLeE3Nd.png)
+
+The extended formulas can be used with polychotomous coding from multiple observers with missing data allowed. p_o is percent observed agreement, p_c is percent chance agreement, n' is the number of items that were coded by two or more observers, q is the total number of categories, r_ik is the number of observers that assigned item i to category k, and r_i is the number of observers that assigned item i to any category.
+
 #### Generalized Formulas (r>2, q>2, weighted)
 ![Generalized formulas for the S score](http://i.imgur.com/WKR4oKP.png)
+
 #### Equivalents
 * [G] Guilford's (1963) G coefficient
 * [RE] Maxwell's (1977) Random error coefficient of agreement
