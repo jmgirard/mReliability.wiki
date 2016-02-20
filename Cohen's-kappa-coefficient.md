@@ -1,11 +1,11 @@
-#### Index Information
+#### Information
 Coming soon...
 
 #### MATLAB Functions
 * [FAST_KAPPA](https://github.com/jmgirard/mReliability/blob/master/FAST_KAPPA.m) %Calculates the simplified kappa coefficient
 * FULL_KAPPA %Calculates the generalized kappa coefficient
 
-#### Simplified Formulas
+#### Simplified Formula
 ![kappa](http://i.imgur.com/xX1DFVp.png)
 
 ![kappa](http://i.imgur.com/sAr4vLZ.png)
@@ -30,7 +30,7 @@ Use these formulas with two observers and two categories (dichotomous).
 
 ![Contingency Table](http://i.imgur.com/jwLTb6f.png)
 
-#### Generalized Formulas
+#### Generalized Formula
 ![kappa](http://i.imgur.com/c6LRZyp.png)
 
 ![kappa](http://i.imgur.com/GN90ZSq.png)
@@ -65,7 +65,7 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 
 ![r](http://i.imgur.com/dfUuvFp.png) is the total number of raters
 
-#### Chronological References
+#### References
 1. Cohen, J. (1960). A coefficient of agreement for nominal scales. _Educational and Psychological Measurement, 20_(1), 37–46.
 1. Rogot, E., & Goldberg, I. D. (1966). A proposed index for measuring agreement in test-retest studies. _Journal of Chronic Diseases, 19_(9), 991–1006.
 1. Cohen, J. (1968). Weighted kappa: Nominal scale agreement with provision for scaled disagreement or partial credit. _Psychological Bulletin, 70_(4), 213–220.
