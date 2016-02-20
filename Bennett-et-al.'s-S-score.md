@@ -73,12 +73,17 @@ Use these formulas with multiple observers, multiple categories, and any [[weigh
 ![rstar_{ik}](http://i.imgur.com/e73r92k.png) is the weighted sum of the ![r_il](http://i.imgur.com/Flr7Kur.png) for all categories
 
 #### Equivalents
-* ![G](http://i.imgur.com/sQ065PS.png) or Guilford's (1963) G coefficient
-* ![RE](http://i.imgur.com/O6ISEh3.png) or Maxwell's (1977) Random error coefficient of agreement
-* ![C](http://i.imgur.com/6okHYuZ.png) or Janson & Vegelius's (1979) C coefficient
-* ![k_n](http://i.imgur.com/47vkFtl.png) or Brennan & Prediger's (1981) Free marginal kappa coefficient
-* ![PABAK](http://i.imgur.com/jMzkWnL.png) or Byrt et al.'s (1993) Prevalence and bias adjusted kappa coefficient
-* ![Pi_R](http://i.imgur.com/Of6fpol.png) or Potter & Levine-Donnerstein's (1999) Redefined pi coefficient
+![G](http://i.imgur.com/sQ065PS.png) or Guilford's (1963) G coefficient
+
+![RE](http://i.imgur.com/O6ISEh3.png) or Maxwell's (1977) Random error coefficient of agreement
+
+![C](http://i.imgur.com/6okHYuZ.png) or Janson & Vegelius's (1979) C coefficient
+
+![k_n](http://i.imgur.com/47vkFtl.png) or Brennan & Prediger's (1981) Free marginal kappa coefficient
+
+![PABAK](http://i.imgur.com/jMzkWnL.png) or Byrt et al.'s (1993) Prevalence and bias adjusted kappa coefficient
+
+![Pi_R](http://i.imgur.com/Of6fpol.png) or Potter & Levine-Donnerstein's (1999) Redefined pi coefficient
 
 #### References
 * Bennett, E. M., Alpert, R., & Goldstein, A. C. (1954). Communication through limited response questioning. _The Public Opinion Quarterly, 18_(3), 303–308.
