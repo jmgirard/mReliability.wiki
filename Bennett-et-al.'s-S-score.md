@@ -12,7 +12,7 @@ The S score is a chance-adjusted index of reliability for categorical measuremen
 
 ![Standard formulas for the S score](http://i.imgur.com/W5kxuJs.png)
 
-Standard formulas can be used with two observers, any number of categories, and a nominal scale.
+Use these formulas with two observers, multiple categories, and a nominal scale.
 
 ![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
 
@@ -29,7 +29,7 @@ Standard formulas can be used with two observers, any number of categories, and 
 
 ![Extended formulas for the S score](http://i.imgur.com/kOkB5hT.png)
 
-Extended formulas can be used with any number of observers, any number of categories, and a nominal scale.
+Use these formulas with multiple observers, multiple categories, and a nominal scale.
 
 ![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
 
