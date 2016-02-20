@@ -24,6 +24,8 @@ Use these formulas with two raters and two categories (dichotomous).
 
 ![p_c](http://i.imgur.com/Ky10akA.png) is percent chance agreement
 
+![Contingency Table](http://i.imgur.com/jwLTb6f.png)
+
 #### Generalized Formulas
 ![Generalized formulas for the S score](http://i.imgur.com/i37NaI0.png)
 
