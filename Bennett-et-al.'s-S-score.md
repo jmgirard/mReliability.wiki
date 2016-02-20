@@ -16,6 +16,12 @@ Use these formulas with two observers and two categories (dichotomous).
 
 ![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
 
+![a](http://i.imgur.com/Ky10akA.png) is the number of items both raters assigned to the first category
+
+![d](http://i.imgur.com/Ky10akA.png) is the number of items both raters assigned to the second category
+
+![n](http://i.imgur.com/Ky10akA.png) is the total number of items
+
 ![p_c](http://i.imgur.com/Ky10akA.png) is percent chance agreement
 
 #### Generalized Formulas
