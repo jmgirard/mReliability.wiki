@@ -65,6 +65,9 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 
 ![rstar_{ik}](http://i.imgur.com/e73r92k.png) is the weighted sum of the ![r_il](http://i.imgur.com/Flr7Kur.png) for all categories
 
+![p_gk](http://i.imgur.com/8ht6lFW.png) is the proportion of items that rater ![g](http://i.imgur.com/ONT5NZB.png) assigned to category ![k](http://i.imgur.com/PvlzGpA.png)
+
+![pbar_cdotk](http://i.imgur.com/lLOBgu4.png) is 
 #### Original References
 * Cohen, J. (1960). A coefficient of agreement for nominal scales. _Educational and Psychological Measurement, 20_(1), 37–46.
 * Cohen, J. (1968). Weighted kappa: Nominal scale agreement with provision for scaled disagreement or partial credit. _Psychological Bulletin, 70_(4), 213–220.
