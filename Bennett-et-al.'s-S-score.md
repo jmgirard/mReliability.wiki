@@ -2,46 +2,21 @@
 The S score is one of the [[chance-adjusted indexes]] of reliability for categorical measurements. It estimates chance agreement using a category-based approach. Specifically, it estimates the probability of observers agreeing at random as the inverse of the number of possible categories. It thus assumes that observers have an equal chance of selecting any given category at random.
 
 #### MATLAB Functions
-* [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) %Calculates the standard S score
+* [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) %Calculates the simplified S score
 * [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) %Calculates the generalized S score
 
-#### Standard Formulas
-![Standard formulas for the S score](http://i.imgur.com/MYVZvxi.png)
+#### Simplified Formulas
+![S](http://i.imgur.com/wIa12YN.png)
 
-![Standard formulas for the S score](http://i.imgur.com/q8g3cTR.png)
+![S](http://i.imgur.com/CgosW1I.png)
 
-![Standard formulas for the S score](http://i.imgur.com/W5kxuJs.png)
+![S](http://i.imgur.com/KLvgPDc.png)
 
-Use these formulas with two observers, multiple categories, and a nominal scale.
-
-![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
-
-![p_c](http://i.imgur.com/Ky10akA.png) is percent chance agreement
-
-![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
-
-![p_kk](http://i.imgur.com/SVgXjYy.png) is the percentage of items that both observers assigned to category ![k](http://i.imgur.com/PvlzGpA.png)
-
-#### Extended Formulas
-![Extended formulas for the S score](http://i.imgur.com/U6zsQRo.png)
-
-![Extended formulas for the S score](http://i.imgur.com/NkTb2O6.png)
-
-![Extended formulas for the S score](http://i.imgur.com/kOkB5hT.png)
-
-Use these formulas with multiple observers, multiple categories, and a nominal scale.
+Use these formulas with two observers and two categories (dichotomous).
 
 ![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
 
 ![p_c](http://i.imgur.com/Ky10akA.png) is percent chance agreement
-
-![n'](http://i.imgur.com/7QJesLV.png) is the number of items that were coded by two or more observers
-
-![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
-
-![r_ik](http://i.imgur.com/DYjTS0U.png) is the number of observers that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![k](http://i.imgur.com/PvlzGpA.png)
-
-![r_i](http://i.imgur.com/ytPAYtb.png) is the number of observers that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
 
 #### Generalized Formulas
 ![Generalized formulas for the S score](http://i.imgur.com/i37NaI0.png)
