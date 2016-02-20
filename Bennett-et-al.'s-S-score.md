@@ -15,7 +15,7 @@ The standard formulas can only be used with nominal coding from two observers wi
 
 The extended formulas can be used with polychotomous coding from multiple observers with missing data allowed. 
 
-![p_o](http://www.sciweavers.org/tex2img.php?eq=p_o&bc=White&fc=Black&im=png&fs=14&ff=modern&edit=0) is percent observed agreement
+![p_o](http://www.sciweavers.org/tex2img.php?eq=p_o&bc=White&fc=Black&im=png&fs=18&ff=modern&edit=0) is percent observed agreement
 
 ![p_c](http://www.sciweavers.org/tex2img.php?eq=p_c&bc=White&fc=Black&im=png&fs=14&ff=modern&edit=0) is percent chance agreement
 
