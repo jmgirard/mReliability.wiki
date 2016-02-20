@@ -45,7 +45,7 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 
 ![r_i](http://i.imgur.com/ytPAYtb.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
 
-#### Chronological References
+#### References
 1. Bennett, E. M., Alpert, R., & Goldstein, A. C. (1954). Communication through limited response questioning. _The Public Opinion Quarterly, 18_(3), 303–308.
 1. Guilford, J. P. (1963). Preparation of item scores for the correlations between persons in a Q factor analysis. _Educational and Psychological Measurement, 23_(1), 13–22.
 1. Maxwell, A. E. (1977). Coefficients of agreement between observers and their interpretation. _The British Journal of Psychiatry, 130_, 79–83.
