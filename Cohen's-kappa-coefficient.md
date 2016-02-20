@@ -12,7 +12,7 @@ Coming soon...
 
 ![kappa](http://i.imgur.com/M2043Z2.png)
 
-Use these formulas with two observers, two categories, and a nominal scale.
+Use these formulas with two observers, multiple categories, and a nominal scale.
 
 ![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
 
