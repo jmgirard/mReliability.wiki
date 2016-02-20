@@ -1,13 +1,15 @@
-#### Information
+#### Index Information
 Coming soon...
 
-#### Functions
+#### MATLAB Functions
 * [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m)
 * FULL_PI
 
-#### Equivalents
-* [K_R] Siegel & Castellan's (1988) Revised kappa coefficient
-* [BAK] Byrt et al.'s (1993) Bias Adjusted kappa coefficient
-
 #### References
 * Scott, W. A. (1955). Reliability of content analysis: The case of nominal scaling. _Public Opinion Quarterly, 19_(3), 321–325.
+* Fleiss, J. L. (1971). Measuring nominal scale agreement among many raters. _Psychological Bulletin, 76_(5), 378–382.
+* Gwet, K. L. (2014). Handbook of inter-rater reliability: The definitive guide to measuring the extent of agreement among raters (4th ed.). Gaithersburg, MD: Advanced Analytics.
+
+#### Equivalent Forms
+1. Siegel, S., & Castellan, N. J. (1988). Nonparametric statistics for the behavioural sciences. New York, NY: McGraw-Hill.
+1. Byrt, T., Bishop, J., & Carlin, J. B. (1993). Bias, prevalence and kappa. _Journal of Clinical Epidemiology, 46_, 423–429.
