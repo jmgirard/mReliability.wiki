@@ -15,17 +15,17 @@ The standard formulas can only be used with nominal coding from two observers wi
 
 The extended formulas can be used with polychotomous coding from multiple observers with missing data allowed. 
 
-![equation](http://www.sciweavers.org/tex2img.php?eq=p_o&bc=White&fc=Black&im=png&fs=14&ff=modern&edit=0) is percent observed agreement
+![p_o](http://www.sciweavers.org/tex2img.php?eq=p_o&bc=White&fc=Black&im=png&fs=14&ff=modern&edit=0) is percent observed agreement
 
-![equation](http://www.sciweavers.org/tex2img.php?eq=p_c&bc=White&fc=Black&im=png&fs=14&ff=modern&edit=0) is percent chance agreement
+![p_c](http://www.sciweavers.org/tex2img.php?eq=p_c&bc=White&fc=Black&im=png&fs=14&ff=modern&edit=0) is percent chance agreement
 
-![equation](http://www.sciweavers.org/tex2img.php?eq=n%27&bc=White&fc=Black&im=png&fs=14&ff=modern&edit=0) is the number of items that were coded by two or more observers
+![n'](http://www.sciweavers.org/tex2img.php?eq=n%27&bc=White&fc=Black&im=png&fs=14&ff=modern&edit=0) is the number of items that were coded by two or more observers
 
-![equation](http://www.sciweavers.org/tex2img.php?eq=q&bc=White&fc=Black&im=png&fs=14&ff=modern&edit=0) is the total number of categories
+![q](http://www.sciweavers.org/tex2img.php?eq=q&bc=White&fc=Black&im=png&fs=14&ff=modern&edit=0) is the total number of categories
 
-![equation](http://www.sciweavers.org/tex2img.php?eq=r_%7Bik%7D&bc=White&fc=Black&im=png&fs=14&ff=modern&edit=0) is the number of observers that assigned item i to category k
+![r_ik](http://www.sciweavers.org/tex2img.php?eq=r_%7Bik%7D&bc=White&fc=Black&im=png&fs=14&ff=modern&edit=0) is the number of observers that assigned item i to category k
 
-![equation](http://www.sciweavers.org/tex2img.php?eq=r_i&bc=White&fc=Black&im=png&fs=14&ff=modern&edit=0) is the number of observers that assigned item i to any category
+![r_i](http://www.sciweavers.org/tex2img.php?eq=r_i&bc=White&fc=Black&im=png&fs=14&ff=modern&edit=0) is the number of observers that assigned item i to any category
 
 #### Generalized Formulas (r>2, q>2, weighted)
 ![Generalized formulas for the S score](http://i.imgur.com/WKR4oKP.png)
