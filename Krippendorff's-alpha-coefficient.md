@@ -11,15 +11,15 @@ Coming soon...
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
 ***
-![alphak](http://i.imgur.com/mA5OYiC.png)
+![p_o](http://i.imgur.com/mA5OYiC.png)
 
-![alphak](http://i.imgur.com/D6oY1tr.png)
+![m_1](http://i.imgur.com/D6oY1tr.png)
 
-![alphak](http://i.imgur.com/KpOp6yX.png)
+![m_2](http://i.imgur.com/KpOp6yX.png)
 
-![alphak](http://i.imgur.com/dszfXZ6.png)
+![p_c](http://i.imgur.com/dszfXZ6.png)
 
-![alphak](http://i.imgur.com/4yMMTRh.png)
+![alpha](http://i.imgur.com/4yMMTRh.png)
 ***
 ![a](http://i.imgur.com/2b0x0r1.png) is the number of items both raters assigned to the first category
 
@@ -40,21 +40,21 @@ Use these formulas with two raters and two (dichotomous) categories:
 #### Generalized Formulas
 Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
 ***
-![alphak](http://i.imgur.com/lTaBbME.png)
+![rstar_ik](http://i.imgur.com/lTaBbME.png)
 
-![alphak](http://i.imgur.com/ePwOBnL.png)
+![p'_o](http://i.imgur.com/ePwOBnL.png)
 
-![alphak](http://i.imgur.com/mrEquPk.png)
+![rbar](http://i.imgur.com/mrEquPk.png)
 
-![alphak](http://i.imgur.com/5nGToQL.png)
+![epsilon_n](http://i.imgur.com/5nGToQL.png)
 
-![alphak](http://i.imgur.com/pSUMaWo.png)
+![p_o](http://i.imgur.com/pSUMaWo.png)
 
-![alphak](http://i.imgur.com/VkMG19m.png)
+![pi_k](http://i.imgur.com/VkMG19m.png)
 
-![alphak](http://i.imgur.com/6z79dtw.png)
+![p_c](http://i.imgur.com/6z79dtw.png)
 
-![alphak](http://i.imgur.com/o5LD6i7.png)
+![alpha](http://i.imgur.com/o5LD6i7.png)
 ***
 ![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
 
