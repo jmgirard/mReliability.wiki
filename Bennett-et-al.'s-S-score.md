@@ -5,8 +5,8 @@ The S score is one of the [[chance-adjusted indexes]] of reliability for categor
 Coming soon...
 
 #### MATLAB Functions
-* [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) %Calculates the simplified S score
-* [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) %Calculates the generalized S score
+* [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) %Calculates S using simplified formulas
+* [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) %Calculates S using generalized formulas
 
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
