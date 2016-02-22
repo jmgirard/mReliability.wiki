@@ -42,6 +42,8 @@ Use these formulas with two raters and two (dichotomous) categories.
 
 ![AC](http://i.imgur.com/D4fp88G.png)
 
+![AC](http://i.imgur.com/SY5gurZ.png)
+
 ![AC](http://i.imgur.com/cRF4dX6.png)
 
 ![AC](http://i.imgur.com/aaIMb9D.png)
@@ -62,11 +64,7 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 
 ![r_i](http://i.imgur.com/ytPAYtb.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
 
-![n_gk](http://i.imgur.com/TkO5k5r.png) is the number of items that rater ![g](http://i.imgur.com/ONT5NZB.png) assigned to category ![k](http://i.imgur.com/PvlzGpA.png)
-
-![n_g](http://i.imgur.com/d4G2cjf.png) is the number of items that rater ![g](http://i.imgur.com/ONT5NZB.png) assigned to any category
-
-![r](http://i.imgur.com/dfUuvFp.png) is the total number of raters
+![n](http://i.imgur.com/DbjBwBh.png) is the total number of items
 
 #### References
 1. Gwet, K. L. (2008). Computing inter-rater reliability and its variance in the presence of high agreement. _The British Journal of Mathematical and Statistical Psychology, 61_(1), 29–48.
