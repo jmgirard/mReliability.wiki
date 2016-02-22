@@ -1,4 +1,7 @@
-#### Index Information
+#### Overview
+Coming soon...
+
+#### History
 Coming soon...
 
 #### MATLAB Functions
@@ -6,6 +9,8 @@ Coming soon...
 * FULL_PI %Calculates pi using generalized formulas
 
 #### Simplified Formulas
+Use these formulas with two raters and two (dichotomous) categories:
+***
 ![pi](http://i.imgur.com/GCUnSEl.png)
 
 ![pi](http://i.imgur.com/g8FOAte.png)
@@ -15,9 +20,7 @@ Coming soon...
 ![pi](http://i.imgur.com/bbAP7bm.png)
 
 ![pi](http://i.imgur.com/Y5c7Kew.png)
-
-Use these formulas with two raters and two (dichotomous) categories.
-
+***
 ![a](http://i.imgur.com/2b0x0r1.png) is the number of items both raters assigned to the first category
 
 ![d](http://i.imgur.com/Q8l80mD.png) is the number of items both raters assigned to the second category
@@ -35,7 +38,18 @@ Use these formulas with two raters and two (dichotomous) categories.
 ![Contingency Table](http://i.imgur.com/jwLTb6f.png)
 
 #### Generalized Formulas
-Coming soon...
+Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
+***
+![pi](http://i.imgur.com/wQwJH5Y.png)
+
+![pi](http://i.imgur.com/TsqvkXG.png)
+
+![pi](http://i.imgur.com/ozIYWLC.png)
+
+![pi](http://i.imgur.com/C6KvqaM.png)
+
+![pi](http://i.imgur.com/lJzQark.png)
+***
 
 #### References
 1. Scott, W. A. (1955). Reliability of content analysis: The case of nominal scaling. _Public Opinion Quarterly, 19_(3), 321–325.
