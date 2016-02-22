@@ -16,7 +16,7 @@ Coming soon...
 
 ![pi](http://i.imgur.com/Y5c7Kew.png)
 
-Use these formulas with two raters and two categories (dichotomous).
+Use these formulas with two raters and two (dichotomous) categories.
 
 ![a](http://i.imgur.com/2b0x0r1.png) is the number of items both raters assigned to the first category
 
