@@ -1,19 +1,22 @@
-#### Index Information
+#### Overview
 The S score is one of the [[chance-adjusted indexes]] of reliability for categorical measurements. It estimates chance agreement using a category-based approach. Specifically, it estimates the probability of observers agreeing at random as the inverse of the number of possible categories. It thus assumes that observers have an equal chance of selecting any given category at random.
+
+#### History
+Coming soon...
 
 #### MATLAB Functions
 * [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) %Calculates the simplified S score
 * [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) %Calculates the generalized S score
 
 #### Simplified Formulas
+Use these formulas with two raters and two (dichotomous) categories:
+***
 ![S](http://i.imgur.com/wIa12YN.png)
 
 ![S](http://i.imgur.com/CgosW1I.png)
 
 ![S](http://i.imgur.com/KLvgPDc.png)
-
-Use these formulas with two raters and two categories (dichotomous).
-
+***
 ![a](http://i.imgur.com/2b0x0r1.png) is the number of items both raters assigned to category 1
 
 ![d](http://i.imgur.com/Q8l80mD.png) is the number of items both raters assigned to category 2
@@ -23,6 +26,8 @@ Use these formulas with two raters and two categories (dichotomous).
 ![Contingency Table](http://i.imgur.com/jwLTb6f.png)
 
 #### Generalized Formulas
+Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
+***
 ![Generalized formulas for the S score](http://i.imgur.com/i37NaI0.png)
 
 ![Generalized formulas for the S score](http://i.imgur.com/s7cBzvp.png)
@@ -30,9 +35,7 @@ Use these formulas with two raters and two categories (dichotomous).
 ![Generalized formulas for the S score](http://i.imgur.com/e2o6YBK.png)
 
 ![Generalized formulas for the S score](http://i.imgur.com/lZ9Wiu1.png)
-
-Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]].
-
+***
 ![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
 
 ![w_kl](http://i.imgur.com/x88isgZ.png) is the weight associated with two raters assigning an item to categories ![k](http://i.imgur.com/PvlzGpA.png) and ![l](http://i.imgur.com/hy18WYL.png)
