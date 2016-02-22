@@ -44,6 +44,8 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 
 ![alphak](http://i.imgur.com/ePwOBnL.png)
 
+![alphak](http://i.imgur.com/mrEquPk.png)
+
 ![alphak](http://i.imgur.com/5nGToQL.png)
 
 ![alphak](http://i.imgur.com/pSUMaWo.png)
@@ -54,8 +56,22 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 
 ![alphak](http://i.imgur.com/o5LD6i7.png)
 ***
+![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
+
+![w_kl](http://i.imgur.com/x88isgZ.png) is the weight associated with two raters assigning an item to categories ![k](http://i.imgur.com/PvlzGpA.png) and ![l](http://i.imgur.com/hy18WYL.png)
+
+![r_il](http://i.imgur.com/Flr7Kur.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![l](http://i.imgur.com/hy18WYL.png)
+
+![n'](http://i.imgur.com/7QJesLV.png) is the number of items that were coded by two or more raters
+
+![r_ik](http://i.imgur.com/DYjTS0U.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![k](http://i.imgur.com/PvlzGpA.png)
+
+![r_i](http://i.imgur.com/ytPAYtb.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
+
+![n](http://i.imgur.com/DbjBwBh.png) is the total number of items
 
 #### References
 1. Krippendorff, K. (1970). Estimating the reliability, systematic error and random error of interval data. _Educational and Psychological Measurement, 30_(1), 61–70.
 1. Krippendorff, K. (1980). Content analysis: An introduction to its methodology. Newbury Park, CA: Sage Publications.
 1. Hayes, A. F., & Krippendorff, K. (2007). Answering the call for a standard reliability measure for coding data. _Communication Methods and Measures, 1_(1), 77–89.
+1. Gwet, K. L. (2014). Handbook of inter-rater reliability: The definitive guide to measuring the extent of agreement among raters (4th ed.). Gaithersburg, MD: Advanced Analytics.
