@@ -11,7 +11,31 @@ Coming soon...
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
 ***
+![alphak](http://i.imgur.com/mA5OYiC.png)
+
+![alphak](http://i.imgur.com/D6oY1tr.png)
+
+![alphak](http://i.imgur.com/KpOp6yX.png)
+
+![alphak](http://i.imgur.com/dszfXZ6.png)
+
+![alphak](http://i.imgur.com/4yMMTRh.png)
 ***
+![a](http://i.imgur.com/2b0x0r1.png) is the number of items both raters assigned to the first category
+
+![d](http://i.imgur.com/Q8l80mD.png) is the number of items both raters assigned to the second category
+
+![n](http://i.imgur.com/DbjBwBh.png) is the total number of items
+
+![f_1](http://i.imgur.com/ZELISpS.png) is the number of items rater A assigned to category 1
+
+![f_2](http://i.imgur.com/7ZybiK6.png) is the number of items rater A assigned to category 2
+
+![g_1](http://i.imgur.com/7yBvf2s.png) is the number of items rater B assigned to category 1
+
+![g_2](http://i.imgur.com/DComozk.png) is the number of items rater B assigned to category 2
+
+![Contingency Table](http://i.imgur.com/jwLTb6f.png)
 
 #### Generalized Formulas
 Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
