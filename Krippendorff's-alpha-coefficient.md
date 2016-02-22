@@ -5,8 +5,8 @@ Coming soon...
 Coming soon...
 
 #### MATLAB Functions
-* [FAST_ALPHAK](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAK.m)
-* FULL_ALPHAK
+* [FAST_ALPHAK](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAK.m) %Calculates alpha using the simplified formulas
+* FULL_ALPHAK %Calculates alpha using the generalized formulas
 
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
