@@ -40,7 +40,19 @@ Use these formulas with two raters and two (dichotomous) categories:
 #### Generalized Formulas
 Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
 ***
+![alphak](http://i.imgur.com/lTaBbME.png)
 
+![alphak](http://i.imgur.com/ePwOBnL.png)
+
+![alphak](http://i.imgur.com/5nGToQL.png)
+
+![alphak](http://i.imgur.com/pSUMaWo.png)
+
+![alphak](http://i.imgur.com/VkMG19m.png)
+
+![alphak](http://i.imgur.com/6z79dtw.png)
+
+![alphak](http://i.imgur.com/o5LD6i7.png)
 ***
 
 #### References
