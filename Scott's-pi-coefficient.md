@@ -50,6 +50,19 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 
 ![pi](http://i.imgur.com/lJzQark.png)
 ***
+![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
+
+![w_kl](http://i.imgur.com/x88isgZ.png) is the weight associated with two raters assigning an item to categories ![k](http://i.imgur.com/PvlzGpA.png) and ![l](http://i.imgur.com/hy18WYL.png)
+
+![r_il](http://i.imgur.com/Flr7Kur.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![l](http://i.imgur.com/hy18WYL.png)
+
+![n'](http://i.imgur.com/7QJesLV.png) is the number of items that were coded by two or more raters
+
+![r_ik](http://i.imgur.com/DYjTS0U.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![k](http://i.imgur.com/PvlzGpA.png)
+
+![r_i](http://i.imgur.com/ytPAYtb.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
+
+![n](http://i.imgur.com/DbjBwBh.png) is the total number of items
 
 #### References
 1. Scott, W. A. (1955). Reliability of content analysis: The case of nominal scaling. _Public Opinion Quarterly, 19_(3), 321–325.
