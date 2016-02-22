@@ -40,7 +40,11 @@ Use these formulas with two raters and two (dichotomous) categories:
 #### Generalized Formulas
 Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
 ***
+
 ***
 
 #### References
+1. Krippendorff, K. (1970). Estimating the reliability, systematic error and random error of interval data. _Educational and Psychological Measurement, 30_(1), 61–70.
 1. Krippendorff, K. (1980). Content analysis: An introduction to its methodology (1st ed.). Newbury Park, CA: Sage Publications.
+1. Hayes, A. F., & Krippendorff, K. (2007). Answering the call for a standard reliability measure for coding data. _Communication Methods and Measures, 1_(1), 77–89.
+1. Krippendorff, K. (2004).
