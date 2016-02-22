@@ -1,4 +1,7 @@
-#### Information
+#### Overview
+Coming soon...
+
+#### History
 Coming soon...
 
 #### MATLAB Functions
@@ -6,14 +9,14 @@ Coming soon...
 * FULL_KAPPA %Calculates the generalized kappa coefficient
 
 #### Simplified Formulas
+Use these formulas with two observers and two (dichotomous) categories:
+***
 ![kappa](http://i.imgur.com/xX1DFVp.png)
 
 ![kappa](http://i.imgur.com/sAr4vLZ.png)
 
 ![kappa](http://i.imgur.com/Oil9hj5.png)
-
-Use these formulas with two observers and two categories (dichotomous).
-
+***
 ![a](http://i.imgur.com/2b0x0r1.png) is the number of items both raters assigned to the first category
 
 ![d](http://i.imgur.com/Q8l80mD.png) is the number of items both raters assigned to the second category
@@ -31,6 +34,8 @@ Use these formulas with two observers and two categories (dichotomous).
 ![Contingency Table](http://i.imgur.com/jwLTb6f.png)
 
 #### Generalized Formulas
+Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
+***
 ![kappa](http://i.imgur.com/c6LRZyp.png)
 
 ![kappa](http://i.imgur.com/GN90ZSq.png)
@@ -44,9 +49,7 @@ Use these formulas with two observers and two categories (dichotomous).
 ![kappa](http://i.imgur.com/NvTNJJv.png)
 
 ![kappa](http://i.imgur.com/zX4AAf4.png)
-
-Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]].
-
+***
 ![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
 
 ![w_kl](http://i.imgur.com/x88isgZ.png) is the weight associated with two raters assigning an item to categories ![k](http://i.imgur.com/PvlzGpA.png) and ![l](http://i.imgur.com/hy18WYL.png)
