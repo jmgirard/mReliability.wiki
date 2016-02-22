@@ -68,8 +68,6 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 
 ![r_i](http://i.imgur.com/ytPAYtb.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
 
-![n](http://i.imgur.com/DbjBwBh.png) is the total number of items
-
 #### References
 1. Krippendorff, K. (1970). Estimating the reliability, systematic error and random error of interval data. _Educational and Psychological Measurement, 30_(1), 61–70.
 1. Krippendorff, K. (1980). Content analysis: An introduction to its methodology. Newbury Park, CA: Sage Publications.
