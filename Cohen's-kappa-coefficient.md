@@ -5,8 +5,8 @@ Coming soon...
 Coming soon...
 
 #### MATLAB Functions
-* [FAST_KAPPA](https://github.com/jmgirard/mReliability/blob/master/FAST_KAPPA.m) %Calculates the simplified kappa coefficient
-* FULL_KAPPA %Calculates the generalized kappa coefficient
+* [FAST_KAPPA](https://github.com/jmgirard/mReliability/blob/master/FAST_KAPPA.m) %Calculates kappa using simplified formulas
+* FULL_KAPPA %Calculates kappa using generalized formulas
 
 #### Simplified Formulas
 Use these formulas with two observers and two (dichotomous) categories:
