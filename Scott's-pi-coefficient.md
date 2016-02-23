@@ -1,5 +1,5 @@
 #### Overview
-Coming soon...
+The pi coefficient is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a distribution-based approach. It assumes that observers have a conspired "quotas" for each category that they work together to meet.
 
 #### History
 Coming soon...
