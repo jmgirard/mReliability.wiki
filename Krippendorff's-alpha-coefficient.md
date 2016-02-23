@@ -1,5 +1,5 @@
 #### Overview
-The alpha coefficient is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a distribution-based approach. Like [[Scott's pi coefficient]], it assumes that observers have a conspired "quota" for each category that they work together to meet. However, unlike the pi coefficient, it also attempts to correct for sample size.
+The alpha coefficient is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a distribution-based approach. Like [[Scott's pi coefficient]], it assumes that observers have a conspired "quota" for each category that they work together to meet. However, unlike the pi coefficient, it also attempts to correct for sample size and yields a higher reliability score with fewer items.
 
 #### History
 Coming soon...
