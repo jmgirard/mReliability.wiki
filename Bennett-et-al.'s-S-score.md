@@ -1,5 +1,5 @@
 #### Overview
-The S score is one of the [[chance-adjusted indexes]] of reliability for categorical measurements. It estimates chance agreement using a category-based approach. Specifically, it estimates the probability of observers agreeing at random as the inverse of the number of possible categories. It thus assumes that observers have an equal chance of selecting any given category at random.
+The S score is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a category-based approach. Specifically, it estimates the probability of observers agreeing at random as the inverse of the number of possible categories. It thus assumes that observers have an equal chance of selecting any given category at random.
 
 #### History
 Coming soon...
