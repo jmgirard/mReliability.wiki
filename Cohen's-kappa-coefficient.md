@@ -1,5 +1,5 @@
 #### Overview
-The kappa coefficient is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a distribution-based approach. Specifically, it assumes that each observer has a quota for each category that he or she works individually to meet.
+The kappa coefficient is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a distribution-based approach. It assumes that observers have individual "quotas" for each category that they work on their own to meet.
 
 #### History
 Coming soon...
