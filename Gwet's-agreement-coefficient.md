@@ -1,5 +1,5 @@
 #### Overview
-Coming soon...
+The agreement coefficient (AC) is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a hybrid (i.e., category-based and distribution-based) approach.
 
 #### History
 Coming soon...
