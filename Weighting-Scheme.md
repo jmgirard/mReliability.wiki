@@ -1,5 +1,5 @@
 #### Overview
-Coming soon...
+Weighting schemes allow observers to gain partial credit for partial agreements. Weights are stored in a square matrix of size q, where q is the number of possible categories. Values in this matrix can be indexed by w_kl where k is the category assigned by the first rater and l is the category assigned by the second rater. Weights range from 0 to 1, where 0 represents no credit and 1 represents full credit.
 
 #### Nominal Weights
 Nominal weights are identity matrices.
