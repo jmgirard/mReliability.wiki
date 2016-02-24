@@ -22,6 +22,8 @@ Interval (i.e., linear) weights are equal to 1 minus the distance between the ca
 
 ![interval](http://i.imgur.com/lzh5JEH.png)
 
+![interval](http://i.imgur.com/3aZdlZZ.png)
+
 #### Ratio Weights
 Ratio weights evaluate the differences between scores relative to their magnitudes.
 
