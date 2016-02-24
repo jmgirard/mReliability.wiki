@@ -1,12 +1,12 @@
 #### Overview
-The agreement coefficient (AC) is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a hybrid (i.e., category-based and distribution-based) approach.
+The gamma coefficient is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a hybrid (i.e., category-based and distribution-based) approach. 
 
 #### History
 Coming soon...
 
 #### MATLAB Functions
-* [FAST_AC](https://github.com/jmgirard/mReliability/blob/master/FAST_AC.m) %Calculate AC using simplified formulas
-* [FULL_AC](https://github.com/jmgirard/mReliability/blob/master/FULL_AC.m) %Calculate AC using generalized formulas
+* [FAST_GAMMA](https://github.com/jmgirard/mReliability/blob/master/FAST_GAMMA.m) %Calculate gamma using simplified formulas
+* [FULL_GAMMA](https://github.com/jmgirard/mReliability/blob/master/FULL_GAMMA.m) %Calculate gamma using generalized formulas
 
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
