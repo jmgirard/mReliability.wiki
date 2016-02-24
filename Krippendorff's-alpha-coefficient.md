@@ -11,11 +11,11 @@ Coming soon...
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
 ***
-![p_o](http://i.imgur.com/mA5OYiC.png)
+![p_o](http://i.imgur.com/9qJE9Ts.png)
 
-![m_1](http://i.imgur.com/D6oY1tr.png)
+![m_1](http://i.imgur.com/xomYqF1.png)
 
-![m_2](http://i.imgur.com/KpOp6yX.png)
+![m_2](http://i.imgur.com/t1jcdKj.png)
 
 ![p_c](http://i.imgur.com/dszfXZ6.png)
 
