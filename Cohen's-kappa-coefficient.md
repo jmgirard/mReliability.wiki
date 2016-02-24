@@ -13,7 +13,7 @@ Use these formulas with two observers and two (dichotomous) categories:
 ***
 ![p_o](http://i.imgur.com/9qJE9Ts.png)
 
-![p_c](http://i.imgur.com/sAr4vLZ.png)
+![p_c](http://i.imgur.com/zYN2hCB.png)
 
 ![kappa](http://i.imgur.com/Oil9hj5.png)
 ***
