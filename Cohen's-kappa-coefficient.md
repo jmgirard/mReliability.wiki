@@ -11,27 +11,27 @@ Coming soon...
 #### Simplified Formulas
 Use these formulas with two observers and two (dichotomous) categories:
 ***
-![kappa](http://i.imgur.com/xX1DFVp.png)
+![p_o](http://i.imgur.com/xX1DFVp.png)
 
-![kappa](http://i.imgur.com/sAr4vLZ.png)
+![p_c](http://i.imgur.com/sAr4vLZ.png)
 
 ![kappa](http://i.imgur.com/Oil9hj5.png)
 ***
-![a](http://i.imgur.com/2b0x0r1.png) is the number of items both raters assigned to the first category
+![n_11](http://i.imgur.com/VxfJ5ao.png) is the number of items both raters assigned to category ![k_1](http://i.imgur.com/j50Nz6U.png)
 
-![d](http://i.imgur.com/Q8l80mD.png) is the number of items both raters assigned to the second category
+![n_22](http://i.imgur.com/DbcHAx6.png) is the number of items both raters assigned to category ![k_2](http://i.imgur.com/B0hD7Eb.png)
 
 ![n](http://i.imgur.com/DbjBwBh.png) is the total number of items
 
-![f_1](http://i.imgur.com/ZELISpS.png) is the number of items rater A assigned to category 1
+![n_1+](http://i.imgur.com/GNZ1IrQ.png) is the number of items rater ![r_1](http://i.imgur.com/JzaePTg.png) assigned to category ![k_1](http://i.imgur.com/j50Nz6U.png)
 
-![f_2](http://i.imgur.com/7ZybiK6.png) is the number of items rater A assigned to category 2
+![n_2+](http://i.imgur.com/OMOik6d.png) is the number of items rater ![r_1](http://i.imgur.com/JzaePTg.png) assigned to category ![k_2](http://i.imgur.com/B0hD7Eb.png)
 
-![g_1](http://i.imgur.com/7yBvf2s.png) is the number of items rater B assigned to category 1
+![n_+1](http://i.imgur.com/P79bqr1.png) is the number of items rater ![r_2](http://i.imgur.com/QHUgLKs.png) assigned to category ![k_1](http://i.imgur.com/j50Nz6U.png)
 
-![g_2](http://i.imgur.com/DComozk.png) is the number of items rater B assigned to category 2
+![n_+2](http://i.imgur.com/fI6BUYZ.png) is the number of items rater ![r_2](http://i.imgur.com/QHUgLKs.png) assigned to category ![k_2](http://i.imgur.com/B0hD7Eb.png)
 
-![Contingency Table](http://i.imgur.com/jwLTb6f.png)
+![Contingency Table](http://i.imgur.com/NyxuYpq.png)
 
 #### Generalized Formulas
 Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
