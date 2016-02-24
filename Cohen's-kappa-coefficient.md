@@ -11,7 +11,7 @@ Coming soon...
 #### Simplified Formulas
 Use these formulas with two observers and two (dichotomous) categories:
 ***
-![p_o](http://i.imgur.com/xX1DFVp.png)
+![p_o](http://i.imgur.com/9qJE9Ts.png)
 
 ![p_c](http://i.imgur.com/sAr4vLZ.png)
 
