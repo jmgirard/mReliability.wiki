@@ -37,15 +37,15 @@ Use these formulas with two raters and two (dichotomous) categories:
 #### Generalized Formulas
 Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
 ***
-![AC](http://i.imgur.com/uDqjxvv.png)
+![rstar_ik](http://i.imgur.com/uDqjxvv.png)
 
-![AC](http://i.imgur.com/D4fp88G.png)
+![p_o](http://i.imgur.com/D4fp88G.png)
 
-![AC](http://i.imgur.com/SY5gurZ.png)
+![T_w](http://i.imgur.com/SY5gurZ.png)
 
-![AC](http://i.imgur.com/cRF4dX6.png)
+![pi_k](http://i.imgur.com/cRF4dX6.png)
 
-![AC](http://i.imgur.com/aaIMb9D.png)
+![p_c](http://i.imgur.com/aaIMb9D.png)
 
 ![gamma](http://i.imgur.com/vfgmXww.png)
 ***
