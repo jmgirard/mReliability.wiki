@@ -16,7 +16,7 @@ Ordinal weights involve the ratio of pairwise combinations.
 #### Interval Weights
 Interval (i.e., linear) weights are equal to 1 minus the distance between the categories divided by the maximum distance between any two possible categories. Here | . | represents the absolute value function. The denominator represents the maximum distance between any two categories.
 
-![interval](http://i.imgur.com/Ii1qV6W.png)
+![interval](http://i.imgur.com/lzh5JEH.png)
 
 #### Ratio Weights
 Ratio weights evaluate the differences between scores relative to their magnitudes.
