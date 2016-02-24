@@ -28,9 +28,9 @@ Use these formulas with two raters and two (dichotomous) categories:
 #### Generalized Formulas
 Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
 ***
-![p_o](http://i.imgur.com/i37NaI0.png)
+![rstar_ik](http://i.imgur.com/i37NaI0.png)
 
-![rstar_ik](http://i.imgur.com/s7cBzvp.png)
+![p_o](http://i.imgur.com/s7cBzvp.png)
 
 ![p_c](http://i.imgur.com/e2o6YBK.png)
 
