@@ -11,7 +11,7 @@ Scott (1955) proposed the pi coefficient to estimate the reliability of two rate
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
 ***
-![p_o](http://i.imgur.com/GCUnSEl.png)
+![p_o](http://i.imgur.com/9qJE9Ts.png)
 
 ![m_1](http://i.imgur.com/xomYqF1.png)
 
