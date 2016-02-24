@@ -28,13 +28,13 @@ Use these formulas with two raters and two (dichotomous) categories:
 #### Generalized Formulas
 Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
 ***
-![Generalized formulas for the S score](http://i.imgur.com/i37NaI0.png)
+![p_o](http://i.imgur.com/i37NaI0.png)
 
-![Generalized formulas for the S score](http://i.imgur.com/s7cBzvp.png)
+![rstar_ik](http://i.imgur.com/s7cBzvp.png)
 
-![Generalized formulas for the S score](http://i.imgur.com/e2o6YBK.png)
+![p_c](http://i.imgur.com/e2o6YBK.png)
 
-![Generalized formulas for the S score](http://i.imgur.com/lZ9Wiu1.png)
+![S](http://i.imgur.com/lZ9Wiu1.png)
 ***
 ![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
 
