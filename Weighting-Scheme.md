@@ -4,7 +4,7 @@ Coming soon...
 #### Nominal Weights
 Nominal weights are identity matrices.
 
-![nominal](http://i.imgur.com/KeIuSPn.png)
+![nominal](http://i.imgur.com/653Jtc3.png)
 
 #### Ordinal Weights
 Ordinal weights involve the ratio of pairwise combinations.
