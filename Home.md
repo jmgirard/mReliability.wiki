@@ -7,7 +7,7 @@ Below you will find information about the indices of inter-observer reliability 
 #### Indexes for Categorical Measurements
 * [[Bennett et al.'s S score]]
 * [[Cohen's kappa coefficient]]
-* [[Gwet's agreement coefficient]]
+* [[Gwet's gamma coefficient]]
 * [[Krippendorff's alpha coefficient]]
 * [[Scott's pi coefficient]]
 
