@@ -1,8 +1,8 @@
 #### Overview
-The pi coefficient is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a distribution-based approach. It assumes that observers have a conspired "quota" for each category that they work together to meet.
+The pi coefficient is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a distribution-based approach. It assumes that observers have a conspired "quota" for each category that they work together to meet. 
 
 #### History
-Coming soon...
+Scott's (1955) formulation only applies to data from two raters and nominal categories. Fleiss (1971) extended it for multiple raters, and Gwet (2014) generalized it for multiple raters, any weighting scheme, and missing data.
 
 #### MATLAB Functions
 * [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m) %Calculates pi using simplified formulas
