@@ -6,7 +6,7 @@ Scott's (1955) formulation only applies to data from two raters and nominal cate
 
 #### MATLAB Functions
 * [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m) %Calculates pi using simplified formulas
-* FULL_PI %Calculates pi using generalized formulas
+* [FULL_PI](https://github.com/jmgirard/mReliability/blob/master/FULL_PI.m) %Calculates pi using generalized formulas
 
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
