@@ -19,7 +19,7 @@ Use these formulas with two raters and two (dichotomous) categories:
 
 ![p_c](http://i.imgur.com/lZpjgNe.png)
 
-![AC](http://i.imgur.com/6TAqU86.png)
+![gamma](http://i.imgur.com/vfgmXww.png)
 ***
 ![n_11](http://i.imgur.com/VxfJ5ao.png) is the number of items both raters assigned to category ![k_1](http://i.imgur.com/j50Nz6U.png)
 
@@ -50,7 +50,7 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 
 ![AC](http://i.imgur.com/aaIMb9D.png)
 
-![AC](http://i.imgur.com/pB5IOpJ.png)
+![gamma](http://i.imgur.com/vfgmXww.png)
 ***
 ![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
 
