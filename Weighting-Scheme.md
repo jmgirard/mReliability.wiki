@@ -29,6 +29,8 @@ Ratio weights evaluate the differences between scores relative to their magnitud
 
 ![ratio](http://i.imgur.com/TTtDvhz.png)
 
+![ratio](http://i.imgur.com/KtA7qCz.png)
+
 #### References
 1. Cohen, J. (1968). Weighted kappa: Nominal scale agreement with provision for scaled disagreement or partial credit. _Psychological Bulletin, 70_(4), 213–220.
 1. Krippendorff, K. (1980). Content analysis: An introduction to its methodology. Newbury Park, CA: Sage Publications.
