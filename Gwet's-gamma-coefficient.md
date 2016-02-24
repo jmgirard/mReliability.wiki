@@ -1,8 +1,5 @@
 #### Overview
-The gamma coefficient is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a hybrid (i.e., category-based and distribution-based) approach. 
-
-#### History
-Coming soon...
+The gamma coefficient is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a hybrid (category- and distribution-based) approach. When applied to nominal categories, it is also called AC_1, and when applied to non-nominal categories, it is also called AC_2.
 
 #### MATLAB Functions
 * [FAST_GAMMA](https://github.com/jmgirard/mReliability/blob/master/FAST_GAMMA.m) %Calculate gamma using simplified formulas
