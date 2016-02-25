@@ -1,6 +1,13 @@
 #### Overview
+Chance-adjusted indices attempt to estimate the amount of agreement that can be expected to occur due to chance (i.e., random guessing by raters). This estimation is accomplished in different ways by different indices; each approach makes its own assumptions which can lead to paradoxical results when violated. Chance-adjusted indices calculate reliability as the ratio of the amount of non-chance agreement that was observed to the amount of non-chance agreement that was possible.
 
-#### Percent Chance Agreement with Dichotomous Categories
+![R](http://i.imgur.com/bIB7hk0.png)
+
+![p_o](http://i.imgur.com/PkFIywD.png) is the percent observed agreement
+
+![p_c](http://i.imgur.com/Ky10akA.png) is the percent chance agreement
+
+#### Chance Agreement with Dichotomous Categories
 
 ***
 ![S](http://i.imgur.com/6UOPSbl.png)
