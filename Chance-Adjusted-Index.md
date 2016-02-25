@@ -37,3 +37,5 @@ Numerous approaches to estimating chance agreement with dichotomous categories h
 ![table](http://i.imgur.com/NyxuYpq.png)
 
 #### References
+1. Zhao, X., Liu, J. S., & Deng, K. (2012). Assumptions behind inter-coder reliability indices. In C. T. Salmon (Ed.), Communication Yearbook (pp. 418–480). Routledge.
+1. Gwet, K. L. (2014). Handbook of inter-rater reliability: The definitive guide to measuring the extent of agreement among raters (4th ed.). Gaithersburg, MD: Advanced Analytics.
