@@ -1,6 +1,6 @@
 #### Overview
 
-#### Examples
+#### Percent Chance Agreement with Dichotomous Categories
 
 ***
 ![S](http://i.imgur.com/6UOPSbl.png)
@@ -16,6 +16,8 @@
 ![m_1](http://i.imgur.com/xomYqF1.png)
 
 ![m_2](http://i.imgur.com/t1jcdKj.png)
+
+![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
 
 ![n_1+](http://i.imgur.com/GNZ1IrQ.png) is the number of items rater ![r_1](http://i.imgur.com/JzaePTg.png) assigned to category ![k_1](http://i.imgur.com/j50Nz6U.png)
 
