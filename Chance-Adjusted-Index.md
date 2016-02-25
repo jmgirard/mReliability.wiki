@@ -7,7 +7,7 @@ Chance-adjusted indices estimate the amount of agreement between raters that can
 
 ![p_c](http://i.imgur.com/Ky10akA.png) is percent chance agreement
 
-#### Chance Agreement with Dichotomous Categories
+#### Chance agreement in simplified formulas
 Numerous approaches to estimating chance agreement with dichotomous categories have been proposed. In general, they adopt one of three main approaches. The category-based approach is adopted by [[Bennett et al.'s S score]]; the individual-distribution-based approach is adopted by [[Cohen's kappa coefficient]]; and the average-distribution-based approach is adopted by [[Scott's pi coefficient]], [[Gwet's gamma coefficient]], and [[Krippendorff's alpha coefficient]]. 
 ***
 ![S](http://i.imgur.com/6UOPSbl.png)
@@ -35,6 +35,9 @@ Numerous approaches to estimating chance agreement with dichotomous categories h
 ![n_+2](http://i.imgur.com/fI6BUYZ.png) is the number of items rater ![r_2](http://i.imgur.com/QHUgLKs.png) assigned to category ![k_2](http://i.imgur.com/B0hD7Eb.png)
 
 ![table](http://i.imgur.com/NyxuYpq.png)
+
+#### Chance agreement in generalized formulas
+Coming soon...
 
 #### References
 1. Zhao, X., Liu, J. S., & Deng, K. (2012). Assumptions behind inter-coder reliability indices. In C. T. Salmon (Ed.), Communication Yearbook (pp. 418–480). Routledge.
