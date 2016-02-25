@@ -8,7 +8,7 @@ Chance-adjusted indices estimate the amount of agreement between raters that can
 ![p_c](http://i.imgur.com/Ky10akA.png) is percent chance agreement
 
 #### Chance Agreement with Dichotomous Categories
-
+Numerous approaches to estimating chance agreement with dichotomous categories have been proposed. In general, they adopt one of three main approaches. The category-based approach is adopted by [[Bennett et al.'s S score]] and its equivalents; the individual-distribution-based approach is adopted by [[Cohen's kappa coefficient]] and its equivalents; and the average-distribution-based approach is adopted by [[Scott's pi coefficient]], [[Gwet's gamma coefficient]], and [[Krippendorff's alpha coefficient]]. 
 ***
 ![S](http://i.imgur.com/6UOPSbl.png)
 
