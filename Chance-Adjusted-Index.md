@@ -3,9 +3,9 @@ Chance-adjusted indices estimate the amount of agreement between raters that can
 
 ![R](http://i.imgur.com/bIB7hk0.png)
 
-![p_o](http://i.imgur.com/PkFIywD.png) is the percent observed agreement
+![p_o](http://i.imgur.com/PkFIywD.png) is percent observed agreement
 
-![p_c](http://i.imgur.com/Ky10akA.png) is the percent chance agreement
+![p_c](http://i.imgur.com/Ky10akA.png) is percent chance agreement
 
 #### Chance Agreement with Dichotomous Categories
 
