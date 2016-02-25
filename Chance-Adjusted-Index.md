@@ -1,5 +1,5 @@
 #### Overview
-Chance-adjusted indices attempt to estimate the amount of agreement that can be expected to occur due to chance (i.e., random guessing by raters). This estimation is accomplished in different ways by different indices; each approach makes its own assumptions which can lead to paradoxical results when violated. Chance-adjusted indices calculate reliability as the ratio of the amount of non-chance agreement that was observed to the amount of non-chance agreement that was possible.
+Chance-adjusted indices estimate the amount of agreement between raters that can be expected to have occurred due to chance (i.e., random guessing). This estimation is accomplished in different ways by different indices; each index makes its own assumptions which can lead to paradoxical results when violated. Chance-adjusted indices calculate reliability as the ratio of observed non-chance agreement to possible non-chance agreement.
 
 ![R](http://i.imgur.com/bIB7hk0.png)
 
