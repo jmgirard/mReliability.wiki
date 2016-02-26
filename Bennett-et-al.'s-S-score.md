@@ -1,5 +1,5 @@
 #### Overview
-The S score is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a category-based approach. Specifically, it estimates the probability of observers agreeing at random as the inverse of the number of possible categories. It thus assumes that observers have an equal chance of selecting any given category at random.
+The S score is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a category-based approach. Specifically, it assumes that observers have an equal chance of selecting any given category at random.
 
 #### History
 Bennett, Alpert, & Goldstein (1954) proposed the S score as an index of reliability for categorical measurements from two raters. It was later generalized by Gwet (2014) to accommodate multiple raters, any [[weighting scheme]], and missing data. It has also been proposed in multiple equivalent forms such as Guilford's (1963) G score; Maxwell's (1977) random error coefficient; Jason & Vegelius's (1979) C score; Brennan & Prediger's (1989) free marginal kappa coefficient; Byrt, Bishop, and Carlin's (1993) prevalence-and-bias-adjusted kappa coefficient; and Potter & Levine-Donnerstein's (1999) redefined pi coefficient.
