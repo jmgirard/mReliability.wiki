@@ -3,7 +3,7 @@ The alpha coefficient is a [[chance-adjusted index]] for the reliability of cate
 
 #### MATLAB Functions
 * [FAST_ALPHAK](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAK.m) %Calculates alpha using simplified formulas
-* FULL_ALPHAK %Calculates alpha using generalized formulas
+* [FULL_ALPHAK](https://github.com/jmgirard/mReliability/blob/master/FULL_ALPHAK.m) %Calculates alpha using generalized formulas
 
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
