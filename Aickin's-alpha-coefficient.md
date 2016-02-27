@@ -8,6 +8,8 @@ Coming soon...
 * [FAST_ALPHAA](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAA.m) %Calculates alpha using the formulas below
 
 #### Formulas
+![p_o](http://i.imgur.com/9qJE9Ts.png)
+
 ![p_kH_A1](http://i.imgur.com/7vu5ito.png)
 
 ![p_kH_B1](http://i.imgur.com/c7gaclh.png)
