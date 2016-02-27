@@ -8,6 +8,7 @@ Coming soon...
 * [FAST_ALPHAA](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAA.m) %Calculates alpha using the formulas below
 
 #### Formulas
+***
 ![p_o](http://i.imgur.com/KMPJyTH.png)
 
 ![p_kH_A1](http://i.imgur.com/7vu5ito.png)
@@ -21,7 +22,12 @@ Coming soon...
 ![p_kH_Atp1](http://i.imgur.com/xOACXRV.png)
 
 ![p_kH_Btp1](http://i.imgur.com/3cRJMLx.png)
+***
+![p_kk](http://i.imgur.com/nCdERw1.png) is the proportion of items that both raters assigned to category ![k](http://i.imgur.com/PvlzGpA.png)
 
+![p_k+](http://i.imgur.com/g8g4Lks.png) is the proportion of items that rater 1 assigned to category ![k](http://i.imgur.com/PvlzGpA.png)
+
+![p_+k](http://i.imgur.com/nkhD6KZ.png) is the proportion of items that rater 2 assigned to category ![k](http://i.imgur.com/PvlzGpA.png)
 
 
 #### References
