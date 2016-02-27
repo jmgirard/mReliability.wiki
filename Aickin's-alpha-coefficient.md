@@ -8,7 +8,19 @@ Coming soon...
 * [FAST_ALPHAA](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAA.m) %Calculates alpha using the formulas below
 
 #### Formulas
-Coming soon...
+![p_kH_A1](http://i.imgur.com/7vu5ito.png)
+
+![p_kH_B1](http://i.imgur.com/c7gaclh.png)
+
+![p_c_t](http://i.imgur.com/6dkChjg.png)
+
+![a_tp1](http://i.imgur.com/WpGYPPz.png)
+
+![p_kH_Atp1](http://i.imgur.com/xOACXRV.png)
+
+![p_kH_Btp1](http://i.imgur.com/3cRJMLx.png)
+
+
 
 #### References
 1. Aickin, M. (1990). Maximum likelihood estimation of agreement in the constant predictive probability model, and its relation to Cohen's kappa. Biometrics, 46, 293–302.
