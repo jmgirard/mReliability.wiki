@@ -18,11 +18,11 @@ Iterate until the difference between two consecutive alphas is less than some cr
 
 ![p_c_t](http://i.imgur.com/6dkChjg.png)
 
-![a_tp1](http://i.imgur.com/WpGYPPz.png)
-
 ![p_kH_Atp1](http://i.imgur.com/xOACXRV.png)
 
 ![p_kH_Btp1](http://i.imgur.com/3cRJMLx.png)
+
+![a_tp1](http://i.imgur.com/WpGYPPz.png)
 ***
 ![p_kk](http://i.imgur.com/nCdERw1.png) is the proportion of items that both raters assigned to category ![k](http://i.imgur.com/PvlzGpA.png)
 
