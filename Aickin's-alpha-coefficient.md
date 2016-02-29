@@ -9,7 +9,7 @@ Coming soon...
 
 #### Formulas
 Use the following formulas with two raters and multiple nominal categories.
-Iterate until the difference between two consecutive alphas is less than some criterion (e.g., 0.001).
+Iterate _t_ until the difference between two consecutive alphas is less than some criterion (e.g., 0.001).
 ***
 ![p_o](http://i.imgur.com/KMPJyTH.png)
 
