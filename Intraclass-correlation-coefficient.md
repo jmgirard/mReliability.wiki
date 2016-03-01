@@ -2,10 +2,10 @@
 Coming soon...
 
 #### MATLAB Functions
-* [ICC_A_1](https://github.com/jmgirard/mReliability/blob/master/ICC_A_1.m)
-* [ICC_A_k](https://github.com/jmgirard/mReliability/blob/master/ICC_A_k.m)
-* [ICC_C_1](https://github.com/jmgirard/mReliability/blob/master/ICC_C_1.m)
-* [ICC_C_k](https://github.com/jmgirard/mReliability/blob/master/ICC_C_k.m)
+* [ICC_A_1](https://github.com/jmgirard/mReliability/blob/master/ICC_A_1.m) %Calculate the single-score agreement ICC
+* [ICC_A_k](https://github.com/jmgirard/mReliability/blob/master/ICC_A_k.m) %Calculate the average-score agreement ICC
+* [ICC_C_1](https://github.com/jmgirard/mReliability/blob/master/ICC_C_1.m) %Calculate the single-score consistency ICC
+* [ICC_C_k](https://github.com/jmgirard/mReliability/blob/master/ICC_C_k.m) %Calculate the average-score consistency ICC
 
 #### Formulas
 ***
