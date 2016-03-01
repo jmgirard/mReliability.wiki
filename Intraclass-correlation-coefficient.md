@@ -8,13 +8,20 @@ Coming soon...
 * [ICC_C_k](https://github.com/jmgirard/mReliability/blob/master/ICC_C_k.m)
 
 #### Formulas
-![ICC_A_1](http://i.imgur.com/dGEkJoT.png)
+***
+![ICC_A_1](http://i.imgur.com/A7un1Cb.png)
 
-![ICC_A_k](http://i.imgur.com/Zzef5f7.png)
+![ICC_A_k](http://i.imgur.com/7iwO970.png)
 
-![ICC_C_1](http://i.imgur.com/4HgxnVX.png)
+![ICC_C_1](http://i.imgur.com/w7KhNST.png)
 
-![ICC_C_k](http://i.imgur.com/bVM3KDf.png)
+![ICC_C_k](http://i.imgur.com/UsVTky3.png)
+***
+![MS_R](http://i.imgur.com/7GRMBkU.png) is the mean square for rows (i.e., items)
+
+![MS_C](http://i.imgur.com/nx2XNVq.png) is the mean square for columns (i.e., raters)
+
+![MS_E](http://i.imgur.com/W1pL2NI.png) is the mean square error
 
 #### References
 * Shrout, P. E., & Fleiss, J. L. (1979). Intraclass correlations: Uses in assessing rater reliability. _Psychological Bulletin, 86_(2), 420–428.
