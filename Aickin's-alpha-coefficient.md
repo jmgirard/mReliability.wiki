@@ -1,8 +1,8 @@
 #### Overview
-Coming soon...
+The alpha coefficient is a [[chance-adjusted index]] for the reliability of categorical measurements. It uses a maximum likelihood approach to estimate the probabilities of each rater assigning "hard to classify" items to each category.
 
 #### MATLAB Functions
-* [FAST_ALPHAA](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAA.m) %Calculates alpha using the formulas below
+* [FAST_ALPHAA](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAA.m) %Calculates alpha using an iterative algorithm
 
 #### Formulas
 Use the following formulas with two raters and multiple nominal categories.
