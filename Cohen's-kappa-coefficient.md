@@ -42,7 +42,7 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 
 ![p_gk](http://i.imgur.com/IjSPFoJ.png)
 
-![pbar_+k](http://i.imgur.com/aChEZ5e.png)
+![pbar_+k](http://i.imgur.com/GdQItpY.png)
 
 ![ssq_kl](http://i.imgur.com/zwMYVKB.png)
 
