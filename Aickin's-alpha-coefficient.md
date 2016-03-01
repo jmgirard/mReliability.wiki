@@ -1,9 +1,6 @@
 #### Overview
 Coming soon...
 
-#### History
-Coming soon...
-
 #### MATLAB Functions
 * [FAST_ALPHAA](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAA.m) %Calculates alpha using the formulas below
 
