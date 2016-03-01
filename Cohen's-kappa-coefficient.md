@@ -36,17 +36,17 @@ Use these formulas with two observers and two (dichotomous) categories:
 #### Generalized Formulas
 Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
 ***
-![kappa](http://i.imgur.com/c6LRZyp.png)
+![rstar_ik](http://i.imgur.com/c6LRZyp.png)
 
-![kappa](http://i.imgur.com/GN90ZSq.png)
+![p_o](http://i.imgur.com/GN90ZSq.png)
 
-![kappa](http://i.imgur.com/IjSPFoJ.png)
+![p_gk](http://i.imgur.com/IjSPFoJ.png)
 
-![kappa](http://i.imgur.com/aChEZ5e.png)
+![pbar_+k](http://i.imgur.com/aChEZ5e.png)
 
-![kappa](http://i.imgur.com/zwMYVKB.png)
+![ssq_kl](http://i.imgur.com/zwMYVKB.png)
 
-![kappa](http://i.imgur.com/NvTNJJv.png)
+![p_c](http://i.imgur.com/iP67wyr.png)
 
 ![kappa](http://i.imgur.com/zX4AAf4.png)
 ***
