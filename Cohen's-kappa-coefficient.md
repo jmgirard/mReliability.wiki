@@ -17,9 +17,9 @@ Use these formulas with two observers and two (dichotomous) categories:
 
 ![kappa](http://i.imgur.com/Oil9hj5.png)
 ***
-![n_11](http://i.imgur.com/VxfJ5ao.png) is the number of items both raters assigned to category ![k_1](http://i.imgur.com/j50Nz6U.png)
+![n_11](http://i.imgur.com/VxfJ5ao.png) is the number of items both raters assigned to category 1
 
-![n_22](http://i.imgur.com/DbcHAx6.png) is the number of items both raters assigned to category ![k_2](http://i.imgur.com/B0hD7Eb.png)
+![n_22](http://i.imgur.com/DbcHAx6.png) is the number of items both raters assigned to category 2
 
 ![n](http://i.imgur.com/DbjBwBh.png) is the total number of items
 
