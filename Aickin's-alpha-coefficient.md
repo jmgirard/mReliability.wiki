@@ -1,5 +1,5 @@
 #### Overview
-The alpha coefficient is a [[chance-adjusted index]] for the reliability of categorical measurements. It uses a maximum likelihood approach to estimate the probabilities of each rater assigning "hard to classify" items to each category.
+The alpha coefficient is an index of the reliability between two raters making categorical measurements. It assumes that the population of items includes two distinct sub-populations: easy-to-classify items and hard-to-classify items. Furthermore, it assumes that all easy-to-classify items are agreed upon by both raters (i.e., without error) and that all hard-to-classify items are classified randomly by both raters (i.e., without knowledge). Some hard-to-classify items will be randomly assigned to the same category by both raters; these items constitute chance agreements. The estimand (or true population value) of alpha is the proportion of all items that are easy-to-classify (i.e., non-chance agreements). In this way, the alpha coefficient is similar to a traditional [[chance-adjusted index]]. However, its denominator does not have chance agreement subtracted from it.
 
 #### MATLAB Functions
 * [FAST_ALPHAA](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAA.m) %Calculates alpha using an iterative algorithm
