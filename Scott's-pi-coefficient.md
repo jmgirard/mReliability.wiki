@@ -21,21 +21,21 @@ Use these formulas with two raters and two (dichotomous) categories:
 
 ![pi](http://i.imgur.com/Y5c7Kew.png)
 ***
-![n_11](http://i.imgur.com/VxfJ5ao.png) is the number of items both raters assigned to category ![k_1](http://i.imgur.com/j50Nz6U.png)
+![n_11](http://i.imgur.com/VxfJ5ao.png) is the number of items both raters assigned to category 1
 
-![n_22](http://i.imgur.com/DbcHAx6.png) is the number of items both raters assigned to category ![k_2](http://i.imgur.com/B0hD7Eb.png)
+![n_22](http://i.imgur.com/DbcHAx6.png) is the number of items both raters assigned to category 2
 
 ![n](http://i.imgur.com/DbjBwBh.png) is the total number of items
 
-![n_1+](http://i.imgur.com/GNZ1IrQ.png) is the number of items rater ![r_1](http://i.imgur.com/JzaePTg.png) assigned to category ![k_1](http://i.imgur.com/j50Nz6U.png)
+![n_1+](http://i.imgur.com/GNZ1IrQ.png) is the number of items rater 1 assigned to category 1
 
-![n_2+](http://i.imgur.com/OMOik6d.png) is the number of items rater ![r_1](http://i.imgur.com/JzaePTg.png) assigned to category ![k_2](http://i.imgur.com/B0hD7Eb.png)
+![n_2+](http://i.imgur.com/OMOik6d.png) is the number of items rater 1 assigned to category 2
 
-![n_+1](http://i.imgur.com/P79bqr1.png) is the number of items rater ![r_2](http://i.imgur.com/QHUgLKs.png) assigned to category ![k_1](http://i.imgur.com/j50Nz6U.png)
+![n_+1](http://i.imgur.com/P79bqr1.png) is the number of items rater 2 assigned to category 1
 
-![n_+2](http://i.imgur.com/fI6BUYZ.png) is the number of items rater ![r_2](http://i.imgur.com/QHUgLKs.png) assigned to category ![k_2](http://i.imgur.com/B0hD7Eb.png)
+![n_+2](http://i.imgur.com/fI6BUYZ.png) is the number of items rater 2 assigned to category 2
 
-![Contingency Table](http://i.imgur.com/NyxuYpq.png)
+![Contingency Table](http://i.imgur.com/6qySGlq.png)
 
 #### Generalized Formulas
 Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
