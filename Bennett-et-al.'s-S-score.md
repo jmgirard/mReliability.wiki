@@ -3,8 +3,6 @@ The S score is a [[chance-adjusted index]] for the reliability of categorical me
 
 Zhao et al. (2012) described these assumptions using the following metaphor. Each rater places _q_ sets of marbles into an urn, where _q_ equals the number of possible categories. Each set has an equal number of marbles and has its own color. For each item to be classified, each rater draws a marble randomly from the urn, notes its color, and then puts it back in the urn. If both raters drew the same color, then both raters classify that item into the category that corresponds to the color of marble that was drawn (i.e., without inspecting the item at all). Only if the raters drew different colors would they classify the item deliberately.
 
-The S score, like all other chance-adjusted indices, is equal to the proportion of possible non-chance (i.e., deliberate) agreements that were actually observed.
-
 #### History
 Bennett, Alpert, & Goldstein (1954) proposed the S score as an index of reliability for categorical measurements from two raters. It was later generalized by Gwet (2014) to accommodate multiple raters, any [[weighting scheme]], and missing data. It has also been proposed in multiple equivalent forms such as Guilford's (1963) G score; Maxwell's (1977) random error coefficient; Jason & Vegelius's (1979) C score; Brennan & Prediger's (1989) free marginal kappa coefficient; Byrt, Bishop, and Carlin's (1993) prevalence-and-bias-adjusted kappa coefficient; and Potter & Levine-Donnerstein's (1999) redefined pi coefficient.
 
