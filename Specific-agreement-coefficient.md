@@ -9,7 +9,7 @@ Coming soon...
 * [FULL_SA](https://github.com/jmgirard/mReliability/blob/master/FULL_SA.m) %Calculates SA using extended formulas
 
 #### Simplified Formulas
-Use these formulas with two raters and two (dichotomous) categories.
+Use these formulas with two raters and two (dichotomous) categories:
 ***
 ![SA_1](http://i.imgur.com/cDA8aFE.png)
 
@@ -25,7 +25,15 @@ Use these formulas with two raters and two (dichotomous) categories.
 
 ![Contingency Table](http://i.imgur.com/6qySGlq.png)
 #### Extended Formulas
-Coming soon...
+Use this formula with multiple raters, multiple categories, and missing data:
+***
+![SA_k](http://i.imgur.com/OstkC2S.png)
+***
+![n'](http://i.imgur.com/7QJesLV.png) is the number of items that were coded by two or more raters
+
+![r_ik](http://i.imgur.com/DYjTS0U.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![k](http://i.imgur.com/PvlzGpA.png)
+
+![r_i](http://i.imgur.com/ytPAYtb.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
 
 #### References
 Coming soon...
