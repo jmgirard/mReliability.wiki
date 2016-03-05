@@ -6,9 +6,13 @@ Some hard-to-classify items will be randomly assigned to the same category by bo
 Because the distribution of easy-to-classify and hard-to-classify items are unknown in any given sample, the alpha coefficient uses a maximum likelihood approach to estimate these distributions. The formulas presented below are based on the aforementioned assumptions and the [Bayes' rule](https://en.wikipedia.org/wiki/Bayes'_rule) from probability theory. Usage of the Bayes' rule follows from the assumption that class distributions for hard-to-classify items are independent between raters.
 
 #### MATLAB Functions
-* [FAST_ALPHAA](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAA.m) %Calculates alpha using an iterative algorithm
+* [FAST_ALPHAA](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAA.m) %Calculates alpha using simplified formulas
+* [FULL_ALPHAA](https://github.com/jmgirard/mReliability/blob/master/FULL_ALPHAA.m) %Calculates alpha using extended formulas
 
-#### Formulas
+#### Simplified Formulas
+Coming soon...
+
+#### Extended Formulas
 Use the following formulas with two raters and multiple nominal categories.
 Iterate _t_ until the difference between two consecutive alphas is less than some criterion (e.g., 0.001).
 ***
@@ -32,7 +36,7 @@ Iterate _t_ until the difference between two consecutive alphas is less than som
 
 ![p_+k](http://i.imgur.com/nkhD6KZ.png) is the proportion of items that rater 2 assigned to category ![k](http://i.imgur.com/PvlzGpA.png)
 
-
 #### References
-1. Aickin, M. (1990). Maximum likelihood estimation of agreement in the constant predictive probability model, and its relation to Cohen's kappa. Biometrics, 46, 293–302.
+1. Aickin, M. (1990). Maximum likelihood estimation of agreement in the constant predictive probability model, and its relation to Cohen's kappa. _Biometrics, 46_, 293–302.
+1. Guggenmoos-Holzmann, I. (1996). The meaning of kappa: Probabilistic concepts of reliability and validity revisited. _Journal of Clinical Epidemiology, 49_(7), 775–782.
 1. Gwet, K. L. (2014). Handbook of inter-rater reliability: The definitive guide to measuring the extent of agreement among raters (4th ed.). Gaithersburg, MD: Advanced Analytics.
