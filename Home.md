@@ -11,6 +11,7 @@ Below you will find information about the indices of inter-observer reliability 
 * [[Gwet's gamma coefficient]]
 * [[Krippendorff's alpha coefficient]]
 * [[Scott's pi coefficient]]
+* [[Specific agreement coefficient]]
 
 #### Indexes for Dimensional Measurements
 * [[Intraclass correlation coefficient]]
