@@ -36,4 +36,5 @@ Use this formula with multiple raters, multiple categories, and missing data:
 ![r_i](http://i.imgur.com/ytPAYtb.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
 
 #### References
-Coming soon...
+1. Beck, A. T., Ward, C. H., Mendelson, M., Mock, J. E., & Erbaugh, J. K. (1962). Reliability of psychiatric diagnosis. 2. A study of consistency of clinical judgments and ratings. _The American Journal of Psychiatry, 119_, 351–357.
+1. Cicchetti, D. V., & Feinstein, A. R. (1990). High agreement but low kappa: II. Resolving the paradoxes. _Journal of Clinical Epidemiology, 43_, 551-558.
