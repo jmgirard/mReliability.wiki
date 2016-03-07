@@ -37,5 +37,6 @@ Use this formula with multiple raters, multiple categories, and missing data:
 
 #### References
 1. Beck, A. T., Ward, C. H., Mendelson, M., Mock, J. E., & Erbaugh, J. K. (1962). Reliability of psychiatric diagnosis. 2. A study of consistency of clinical judgments and ratings. _The American Journal of Psychiatry, 119_, 351–357.
+1. Spitzer, R. L., & Fleiss, J. L. (1974). A re-analysis of the reliability of psychiatric diagnosis. _British Journal of Psychiatry, 125_, 341–7.
 1. Uebersax, J. S. (1982). A design-independent method for measuring the reliability of psychiatric diagnosis. _Journal of Psychiatric Research, 17_(4), 335–342.
 1. Cicchetti, D. V., & Feinstein, A. R. (1990). High agreement but low kappa: II. Resolving the paradoxes. _Journal of Clinical Epidemiology, 43_, 551-558.
