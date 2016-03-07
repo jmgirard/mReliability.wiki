@@ -3,7 +3,7 @@ The alpha coefficient is an index of the reliability between two raters making c
 
 Some hard-to-classify items will be randomly assigned to the same category by both raters; these items constitute chance agreements. The estimand (i.e., true population value) of alpha is the proportion of all items that are easy-to-classify. Since easy-to-classify items constitute non-chance agreements, the alpha coefficient is thus similar to a traditional [[chance-adjusted index]].
 
-Because the distribution of easy-to-classify and hard-to-classify items are unknown in any given sample, the alpha coefficient uses a maximum likelihood approach to estimate these distributions. The formulas presented below are based on the aforementioned assumptions and the [Bayes' rule](https://en.wikipedia.org/wiki/Bayes'_rule) from probability theory. Usage of the Bayes' rule follows from the assumption that class distributions for hard-to-classify items are independent between raters.
+Because the distribution of easy-to-classify and hard-to-classify items are unknown in any given sample, the alpha coefficient uses either a log-linear quasi-independence model (simplified formulas) or a maximum likelihood approach (extended formulas) to estimate these distributions. The maximum likelihood approach is based on the aforementioned assumptions and the [Bayes' rule](https://en.wikipedia.org/wiki/Bayes'_rule) from probability theory. Usage of the Bayes' rule follows from the assumption that class distributions for hard-to-classify items are independent between raters.
 
 #### MATLAB Functions
 * [FAST_ALPHAA](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAA.m) %Calculates alpha using simplified formulas
