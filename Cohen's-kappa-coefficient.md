@@ -77,5 +77,6 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 1. Rogot, E., & Goldberg, I. D. (1966). A proposed index for measuring agreement in test-retest studies. _Journal of Chronic Diseases, 19_(9), 991–1006.
 1. Cohen, J. (1968). Weighted kappa: Nominal scale agreement with provision for scaled disagreement or partial credit. _Psychological Bulletin, 70_(4), 213–220.
 1. Conger, A. J. (1980). Integration and generalization of kappas for multiple raters. _Psychological Bulletin, 88_(2), 322–328.
+1. Uebersax, J. S. (1982). A design-independent method for measuring the reliability of psychiatric diagnosis. _Journal of Psychiatric Research, 17_(4), 335–342.
 1. Zhao, X., Liu, J. S., & Deng, K. (2012). Assumptions behind inter-coder reliability indices. In C. T. Salmon (Ed.), Communication Yearbook (pp. 418–480). Routledge.
 1. Gwet, K. L. (2014). Handbook of inter-rater reliability: The definitive guide to measuring the extent of agreement among raters (4th ed.). Gaithersburg, MD: Advanced Analytics.
