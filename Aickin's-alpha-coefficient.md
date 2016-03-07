@@ -10,7 +10,14 @@ Because the distribution of easy-to-classify and hard-to-classify items are unkn
 * [FULL_ALPHAA](https://github.com/jmgirard/mReliability/blob/master/FULL_ALPHAA.m) %Calculates alpha using extended formulas
 
 #### Simplified Formulas
-Coming soon...
+Use these formulas with two raters and two (dichotomous) categories:
+***
+![p_o](http://i.imgur.com/nydCl4h.png)
+
+![OR](http://i.imgur.com/3qJ7aO8.png)
+
+![alpha](http://i.imgur.com/5J18A7H.png)
+***
 
 #### Extended Formulas
 Use the following formulas with two raters and multiple nominal categories.
