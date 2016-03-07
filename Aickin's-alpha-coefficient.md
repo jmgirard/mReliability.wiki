@@ -56,5 +56,5 @@ Iterate _t_ until the difference between two consecutive alphas is less than som
 
 #### References
 1. Aickin, M. (1990). Maximum likelihood estimation of agreement in the constant predictive probability model, and its relation to Cohen's kappa. _Biometrics, 46_, 293–302.
-1. Guggenmoos-Holzmann, I. (1996). The meaning of kappa: Probabilistic concepts of reliability and validity revisited. _Journal of Clinical Epidemiology, 49_(7), 775–782.
+1. Guggenmoos-Holzmann, I. (1993). How reliable are chance-corrected measures of agreement? _Statistics in Medicine, 12_, 2191–205.
 1. Gwet, K. L. (2014). Handbook of inter-rater reliability: The definitive guide to measuring the extent of agreement among raters (4th ed.). Gaithersburg, MD: Advanced Analytics.
