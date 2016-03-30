@@ -1,5 +1,5 @@
 #### Overview
-Coming soon...
+Specific agreement is an index of the reliability of categorical measurements. Unlike other measures, it describes the amount of agreement observed with regard to a specific (i.e., individual) category. Thus, multiple specific agreement scores are typically used in a given project (i.e., one score for each category). With two raters, the interpretation of specific agreement for a given category is that it equals the probability of one rater assigning an item to that category given that the other rater has also assigned that item to that category. With more than two raters, the interpretation becomes the probability of a randomly chosen rater assigning an item to that category given that another randomly chosen rater has also assigned that item to that category. When applied to binary (i.e., dichotomous) tasks, specific agreement on the positive category is often referred to as positive agreement (PA) and specific agreement on the negative category is often referred to as negative agreement (NA).
 
 #### History
 Coming soon...
