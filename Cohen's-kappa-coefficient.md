@@ -9,8 +9,7 @@ Zhao et al. (2012) described these assumptions using the following metaphor (in 
 Cohen (1960) proposed the kappa coefficient as an alternative to [[Scott's pi coefficient]] for estimating the reliability of two raters using nominal categories. Cohen (1968) then extended the kappa coefficient to accommodate a [[weighting scheme]] and Conger (1980) extended it to accommodate any number of raters. Gwet (2014) fully generalized it to accommodate multiple raters, multiple categories, any [[weighting scheme]], and missing data. It is worth noting that Rogot & Goldberg's (1966) A_2 coefficient is equivalent to Cohen's kappa coefficient.
 
 #### MATLAB Functions
-* [FAST_KAPPA](https://github.com/jmgirard/mReliability/blob/master/FAST_KAPPA.m) %Calculates kappa using simplified formulas
-* [FULL_KAPPA](https://github.com/jmgirard/mReliability/blob/master/FULL_KAPPA.m) %Calculates kappa using generalized formulas
+* [mKAPPA](https://github.com/jmgirard/mReliability/blob/master/mKAPPA.m) %Calculates kappa using vectorized formulas
 
 #### Simplified Formulas
 Use these formulas with two observers and two (dichotomous) categories:
