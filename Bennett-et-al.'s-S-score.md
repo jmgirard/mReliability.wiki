@@ -9,8 +9,7 @@ Zhao et al. (2012) described these assumptions using the following metaphor. Eac
 Bennett, Alpert, & Goldstein (1954) proposed the S score as an index of reliability for categorical measurements from two raters. It was later generalized by Gwet (2014) to accommodate multiple raters, any [[weighting scheme]], and missing data. It has also been proposed in multiple equivalent forms such as Guilford's (1963) G score; Maxwell's (1977) random error coefficient; Jason & Vegelius's (1979) C score; Brennan & Prediger's (1989) free marginal kappa coefficient; Byrt, Bishop, and Carlin's (1993) prevalence-and-bias-adjusted kappa coefficient; and Potter & Levine-Donnerstein's (1999) redefined pi coefficient.
 
 #### MATLAB Functions
-* [FAST_S](https://github.com/jmgirard/mReliability/blob/master/FAST_S.m) %Calculates S using simplified formulas
-* [FULL_S](https://github.com/jmgirard/mReliability/blob/master/FULL_S.m) %Calculates S using generalized formulas
+* [mSSCORE](https://github.com/jmgirard/mReliability/blob/master/mSSCORE.m) %Calculates S using vectorized formulas
 
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
