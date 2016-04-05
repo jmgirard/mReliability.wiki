@@ -2,8 +2,7 @@
 The gamma coefficient is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using a hybrid (category- and average-distribution-based) approach. It is also called Gwet's agreement coefficient (AC1 when [[nominal|weighting scheme]] and AC2 when [[non-nominal|weighting scheme]]).
 
 #### MATLAB Functions
-* [FAST_GAMMA](https://github.com/jmgirard/mReliability/blob/master/FAST_GAMMA.m) %Calculate gamma using simplified formulas
-* [FULL_GAMMA](https://github.com/jmgirard/mReliability/blob/master/FULL_GAMMA.m) %Calculate gamma using generalized formulas
+* [mGAMMA](https://github.com/jmgirard/mReliability/blob/master/mGAMMA.m) %Calculate gamma using vectorized formulas
 
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
