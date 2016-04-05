@@ -2,8 +2,7 @@
 The alpha coefficient is a [[chance-adjusted index]] for the reliability of categorical measurements. It estimates chance agreement using an average-distribution-based approach. Like [[Scott's pi coefficient]], it assumes that observers have a conspired "quota" for each category that they work together to meet. However, unlike pi, it also attempts to correct for sample size and yields a higher reliability score than the pi coefficient when the reliability experiment includes fewer items.
 
 #### MATLAB Functions
-* [FAST_ALPHAK](https://github.com/jmgirard/mReliability/blob/master/FAST_ALPHAK.m) %Calculates alpha using simplified formulas
-* [FULL_ALPHAK](https://github.com/jmgirard/mReliability/blob/master/FULL_ALPHAK.m) %Calculates alpha using generalized formulas
+* [mALPHAK](https://github.com/jmgirard/mReliability/blob/master/mALPHAK.m) %Calculates alpha using vectorized formulas
 
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
