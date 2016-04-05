@@ -9,8 +9,7 @@ Zhao et al. (2012) described these assumptions using the following metaphor (in 
 Scott (1955) proposed the pi coefficient to estimate the reliability of two raters assigning items to nominal categories. Fleiss (1971) extended the pi coefficient to accommodate multiple raters. Then, Gwet (2014) generalized the pi coefficient to accommodate multiple raters, any [[weighting scheme]], and missing data. The generalized formulas provided here, and instantiated in the [FULL_PI](https://github.com/jmgirard/mReliability/blob/master/FULL_PI.m) function, correspond to Gwet's formulation (which he refers to as the generalized Fleiss' kappa coefficient). It is also worth noting that several other reliability indices are equivalent to Scott's pi coefficient including Siegel & Castellan's (1988) revised kappa coefficient and Byrt, Bishop, and Carlin's (1993) bias-adjusted kappa coefficient.
 
 #### MATLAB Functions
-* [FAST_PI](https://github.com/jmgirard/mReliability/blob/master/FAST_PI.m) %Calculates pi using simplified formulas
-* [FULL_PI](https://github.com/jmgirard/mReliability/blob/master/FULL_PI.m) %Calculates pi using generalized formulas
+* [mSCOTTPI](https://github.com/jmgirard/mReliability/blob/master/mSCOTTPI.m) %Calculates pi using vectorized formulas
 
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
