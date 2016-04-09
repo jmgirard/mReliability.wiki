@@ -4,6 +4,10 @@ mReliability is a collection of open-source functions for calculating inter-obse
 
 Below you will find information about the indices of inter-observer reliability that are included in mReliability. They are organized by type and ordered alphabetically.
 
+#### General Information Pages
+* ![Chance-adjusted index](https://github.com/jmgirard/mReliability/wiki/Chance-adjusted-index)
+* ![Weighting scheme](https://github.com/jmgirard/mReliability/wiki/Weighting-scheme)
+
 #### Indexes for Categorical Measurements
 * [[Aickin's alpha coefficient]]
 * [[Bennett et al.'s S score]]
