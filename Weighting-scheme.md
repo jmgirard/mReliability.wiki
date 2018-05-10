@@ -1,14 +1,14 @@
 #### Overview
-Weighting schemes allow observers to gain partial credit for partial agreements. Weights are stored in a square matrix of size q, where q is the number of possible categories. Values in this matrix can be indexed by w_kl where k is the category assigned by the first rater and l is the category assigned by the second rater. Weights range from 0 to 1, where 0 represents no credit and 1 represents full credit. Full credit is always assigned on the diagonal (i.e., when k = l).
+Weighting schemes allow raters to gain partial credit for partial agreements. Weights are stored in a square matrix of size q, where q is the number of possible categories. Values in this matrix can be indexed by w_kl where k is the category assigned by the first rater and l is the category assigned by the second rater. Weights range from 0 to 1, where 0 represents no credit and 1 represents full credit. Full credit is always assigned on the diagonal (i.e., when k = l).
 
 The provided tables are examples for when the number of possible categories is five (q=5). Do not use these example weights if the number of possible categories is a number different from five.
 
-#### Nominal Weights
-Nominal weights are identity matrices.
+#### Identity Weights
+Identity weights are identity matrices and are useful when categories are distinct and unordered (i.e., nominal).
 
-![nominal](http://i.imgur.com/653Jtc3.png)
+![identity](http://i.imgur.com/653Jtc3.png)
 
-![nominal](http://i.imgur.com/8BxGCDe.png)
+
 
 #### Ordinal Weights
 Ordinal weights involve the ratio of pairwise combinations.
