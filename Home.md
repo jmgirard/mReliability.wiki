@@ -9,7 +9,7 @@ Below you will find information about the indices of inter-observer reliability 
 * [[Weighting scheme]]
 
 #### Indexes for Categorical Measurements
-* [[Observed Agreement]]
+* [[Agreement or Accuracy]]
 * [[Bennett et al.'s S score]]
 * [[Cohen's kappa coefficient]]
 * [[Gwet's gamma coefficient]]
