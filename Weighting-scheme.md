@@ -6,16 +6,21 @@ Identity weights are identity matrices and are useful when categories are distin
 
 ![identity](https://imgur.com/mgHJqlg.png)
 
+![identitymat](https://imgur.com/30tDPO5.png)
 
 #### Linear Weights
 Linear weights are equal to 1 minus the distance between the categories divided by the maximum distance between any two possible categories. Here | . | represents the absolute value function. The denominator represents the maximum distance between any two categories.
 
 ![linear](https://i.imgur.com/guahizH.png)
 
+![linearmat](https://imgur.com/qKe3CsO.png)
+
 #### Quadratic Weights
 Quadratic weights are similar to linear weights except that the numerator and denominator (i.e., observed and maximum distances) are squared prior to division. This squaring results in higher values than linear weights and thus a more "forgiving" scheme.
 
 ![quadratic](https://imgur.com/wtx8bQk.png)
+
+![quadraticmat](https://imgur.com/E8dTW3t.png)
 
 #### References
 1. Cohen, J. (1968). Weighted kappa: Nominal scale agreement with provision for scaled disagreement or partial credit. _Psychological Bulletin, 70_(4), 213–220.
