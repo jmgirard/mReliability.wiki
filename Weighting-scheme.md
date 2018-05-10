@@ -13,7 +13,7 @@ Linear weights are equal to 1 minus the distance between the categories divided 
 ![linear](https://i.imgur.com/guahizH.png)
 
 #### Quadratic Weights
-Quadratic weights are similar to linear weights except that the numerator and denominator (i.e., observed and maximum distances) are squared prior to division. This squaring results in a 
+Quadratic weights are similar to linear weights except that the numerator and denominator (i.e., observed and maximum distances) are squared prior to division. This squaring results in higher values than linear weights and thus a more "forgiving" scheme.
 
 ![quadratic](https://imgur.com/wtx8bQk.png)
 
