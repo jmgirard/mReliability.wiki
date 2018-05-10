@@ -4,7 +4,7 @@ Weighting schemes allow raters to gain partial credit for partial agreements. We
 #### Identity Weights
 Identity weights are identity matrices and are useful when categories are distinct and unordered (i.e., nominal).
 
-![identity](http://i.imgur.com/653Jtc3.png)
+![identity](https://imgur.com/mgHJqlg.png)
 
 
 #### Linear Weights
