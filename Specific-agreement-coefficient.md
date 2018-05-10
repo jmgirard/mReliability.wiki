@@ -5,8 +5,7 @@ Specific agreement is an index of the reliability of categorical measurements. U
 Dice (1945) proposed specific agreement as a measure of ecological association between two species. Beck et al. (1962) recognized its applicability to inter-observer reliability and used it to assess agreement between two diagnosticians on specific psychiatric disorders. Uebersax (1982) provided extended formulas that could be applied to multiple raters and designs (including those with missing data). Finally, Cicchetti and Feinstein (1990) proposed specific agreement as a solution to the problems and paradoxes associated with [[chance-adjusted reliability indexes|chance-adjusted index]]. It is worth noting that positive agreement (PA) for two raters is equivalent to the [F1 score](https://en.wikipedia.org/wiki/F1_score) commonly used in computer science (Van Rijsbergen, 1979).
 
 #### MATLAB Functions
-* [FAST_SA](https://github.com/jmgirard/mReliability/blob/master/FAST_SA.m) %Calculates SA using simplified formulas
-* [FULL_SA](https://github.com/jmgirard/mReliability/blob/master/FULL_SA.m) %Calculates SA using extended formulas
+* [mSPECIFIC](https://github.com/jmgirard/mReliability/blob/master/mSPECIFIC.m) %Calculates SA using vectorized formulas
 
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
