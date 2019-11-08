@@ -38,7 +38,7 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 ***
 ![rstar_ik](http://i.imgur.com/lTaBbME.png)
 
-![p'_o](https://imgur.com/RjmAfdg)
+![p'_o](https://imgur.com/RjmAfdg.png)
 
 ![rbar](http://i.imgur.com/mrEquPk.png)
 
