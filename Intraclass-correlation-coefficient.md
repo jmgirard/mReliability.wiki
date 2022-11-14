@@ -22,6 +22,14 @@ As a final note, because all two-way ICCs rely on partitioning the variance and 
 * [ICC_C_1](https://github.com/jmgirard/mReliability/blob/master/ICC_C_1.m) %Calculates the single-score consistency ICC
 * [ICC_C_k](https://github.com/jmgirard/mReliability/blob/master/ICC_C_k.m) %Calculates the average-score consistency ICC
 
+#### Population Formulas
+***
+$$ICC(A,1) = \frac{\sigma_r^2}{\sigma_r^2 + \sigma_c^2 + \sigma_{rc}^2}$$
+$$ICC(A,k) = \frac{\sigma_r^2}{\sigma_r^2 + (\sigma_c^2 + \sigma_{rc}^2) / k}$$
+$$ICC(C,1) = \frac{\sigma_r^2}{\sigma_r^2 + \sigma_{rc}^2}$$
+$$ICC(C,k) = \frac{\sigma_r^2}{\sigma_r^2 + \sigma_{rc}^2 / k}$$
+***
+
 #### Sample Formulas
 ***
 $$ICC(A,1) = \frac{MS_R - MS_E}{MS_R + (k - 1)MS_E + \frac{k}{n}(MS_C - MS_E)}$$
