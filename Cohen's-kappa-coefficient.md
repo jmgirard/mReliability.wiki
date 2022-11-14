@@ -47,9 +47,9 @@ $$p_{gk} = \frac{n_{gk}}{n_g}$$
 
 $$\bar p_{+k} = \frac{1}{r} \sum_{g=1}^r p_{gk}$$
 
-$$s_{kl}^2 = \frac{1}{r-1}\left(\sum_{g=1}^r p_{gk} p_{gl} - r {\bar{p}}_{+k} {\bar{p}}_{+l}\right)$$
+$$s_{kl}^2 = \frac{1}{r-1} \left( \sum_{g=1}^r p_{gk} p_{gl} - r {\bar p_{+k} {\bar p_{+l} \right)$$
 
-$$p_c = \sum_{k,l}^q w_{kl}({\bar{p}}_{+k} {\bar{p}}_{k+} - s_{kl}^2/r)$$
+$$p_c = \sum_{k,l}^q w_{kl} (\bar p_{+k} \bar p_{k+} - s_{kl}^2 / r)$$
 
 $$\kappa = \frac{p_o - p_c}{1 - p_c}$$
 ***
