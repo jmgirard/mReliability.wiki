@@ -42,9 +42,9 @@ $$r_{ik}^\star = \sum_{l=1}^q w_{kl} r_{il}$$
 
 $$\bar r = \frac{1}{n'} \sum_{i=1}^{n'} r_i$$
 
-$$\epsilon_n = \frac{1}{n' \bar r}
+$$\varepsilon_n = \frac{1}{n' \bar r}$$
 
-$$p_o = p'_o (1 - \epsilon_n) + \epsilon_n$$
+$$p_o = p'_o (1 - \varepsilon_n) + \varepsilon_n$$
 
 $$\pi_k = \frac{1}{n'} \sum_{i=1}^{n'} \frac{r_{ik}}{\bar r}$$
 
