@@ -7,60 +7,60 @@ The gamma coefficient is a [[chance-adjusted index]] for the reliability of cate
 #### Simplified Formulas
 Use these formulas with two raters and two (dichotomous) categories:
 ***
-![p_o](http://i.imgur.com/9qJE9Ts.png)
+$$p_o = \frac{n_{11} + n_{22}}{n}$$
 
-![m_1](http://i.imgur.com/xomYqF1.png)
+$$m_1 = \frac{n_{+1} + n_{1+}}{2}$$
 
-![m_2](http://i.imgur.com/t1jcdKj.png)
+$$m_2 = \frac{n_{+2} + n_{2+}}{2}$$
 
-![p_c](http://i.imgur.com/lZpjgNe.png)
+$$p_c = \left( \frac{m_1}{n} \right) \left( \frac{m_2}{n} \right) + \left( \frac{m_1}{n} \right) \left( \frac{m_2}{n} \right)$$
 
-![gamma](http://i.imgur.com/vfgmXww.png)
+$$\gamma = \frac{p_o - p_c}{1 - p_c}$$
 ***
-![n_11](http://i.imgur.com/VxfJ5ao.png) is the number of items both raters assigned to category 1
+$n_{11}$ is the number of items both raters assigned to category 1
 
-![n_22](http://i.imgur.com/DbcHAx6.png) is the number of items both raters assigned to category 2
+$n_{22}$ is the number of items both raters assigned to category 2
 
-![n](http://i.imgur.com/DbjBwBh.png) is the total number of items
+$n$ is the total number of items
 
-![n_1+](http://i.imgur.com/GNZ1IrQ.png) is the number of items rater 1 assigned to category 1
+$n_{1+}$ is the number of items rater 1 assigned to category 1
 
-![n_2+](http://i.imgur.com/OMOik6d.png) is the number of items rater 1 assigned to category 2
+$n_{2+}$ is the number of items rater 1 assigned to category 2
 
-![n_+1](http://i.imgur.com/P79bqr1.png) is the number of items rater 2 assigned to category 1
+$n_{+1}$ is the number of items rater 2 assigned to category 1
 
-![n_+2](http://i.imgur.com/fI6BUYZ.png) is the number of items rater 2 assigned to category 2
+$n_{+2}$ is the number of items rater 2 assigned to category 2
 
 ![Contingency Table](http://i.imgur.com/6qySGlq.png)
 
 #### Generalized Formulas
 Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
 ***
-![rstar_ik](http://i.imgur.com/uDqjxvv.png)
+$$r_{ik}^\star = \sum_{l=1}^q w_{kl} r_{il}$$
 
-![p_o](http://i.imgur.com/D4fp88G.png)
+$$p_o = \frac{1}{n'} \sum_{i=1}^{n'} \sum_{k=1}^q \frac{r_{ik} (r_{ik}^\star - 1)}{r_i (r_i - 1)}$$
 
-![T_w](http://i.imgur.com/SY5gurZ.png)
+$$T_w = \sum_{k,l} w_{kl}$$
 
-![pi_k](http://i.imgur.com/cRF4dX6.png)
+$$\pi_k = \frac{1}{n} \sum_{i=1}^n \frac{r_{ik}}{r_i}$$
 
-![p_c](http://i.imgur.com/aaIMb9D.png)
+$$p_c = \frac{T_w}{q(q-1)} \sum_{k,l} \pi_k (1 - \pi_k)$$
 
-![gamma](http://i.imgur.com/vfgmXww.png)
+$$\gamma = \frac{p_o - p_c}{1 - p_c}$$
 ***
-![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
+$q$ is the total number of categories
 
-![w_kl](http://i.imgur.com/x88isgZ.png) is the weight associated with two raters assigning an item to categories ![k](http://i.imgur.com/PvlzGpA.png) and ![l](http://i.imgur.com/hy18WYL.png)
+$w_{kl}$ is the weight associated with two raters assigning an item to categories $k$ and $l$
 
-![r_il](http://i.imgur.com/Flr7Kur.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![l](http://i.imgur.com/hy18WYL.png)
+$r_{il}$ is the number of raters that assigned item $i$ to category $l$
 
-![n'](http://i.imgur.com/7QJesLV.png) is the number of items that were coded by two or more raters
+$n'$ is the number of items that were coded by two or more raters
 
-![r_ik](http://i.imgur.com/DYjTS0U.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![k](http://i.imgur.com/PvlzGpA.png)
+$r_{ik}$ is the number of raters that assigned item $i$ to category $k$
 
-![r_i](http://i.imgur.com/ytPAYtb.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
+$r_i$ is the number of raters that assigned item $i$ to any category
 
-![n](http://i.imgur.com/DbjBwBh.png) is the total number of items
+$n$ is the total number of items
 
 #### References
 1. Gwet, K. L. (2008). Computing inter-rater reliability and its variance in the presence of high agreement. _The British Journal of Mathematical and Statistical Psychology, 61_(1), 29–48.
