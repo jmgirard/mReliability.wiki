@@ -3,7 +3,7 @@ The inter-class correlation coefficient (i.e., Pearson’s $r$) is used to measu
 
 All ICCs attempt to partition the variance in a set of measurements according to sources. Although techniques from Generalizability theory can be used to accommodate any number of sources, we focus on ICCs that accommodate two sources of systematic variance (i.e., two-way models) as these are commonly applicable to reliability analysis. One source of systematic variance is always present: the random sampling of objects of measurement. This variance is typically represented as variance across rows of a table in which each row corresponds to the data from a single object of measurement (e.g., participant or observation). Another source of variance that is almost always present in reliability contexts is the random (or fixed) sampling of measurements. This variance is typically represented as variance across columns of a table in which each column corresponds to the data from a single measurement provider (e.g., observer or instrument). The values in such tables can be conveniently indexed using matrix notation where each object of measurement $i \in [1,n]$ and each measurement provider $j \in [1,k]$. The measurement of object $i$ from provider $j$ is thus indexed $x_{ij}$ (see below).
 
-The basic logic of the variance partitioning in an ICC for reliability analysis is that, if reliability is good, then the variance between rows (i.e., objects) should constitute a relatively large amount of the total variance in measurements. Thus, the other sources of variance should constitute a relatively small amount of the total variance. Reliability can be quantified as the proportion of the total "relevant" variance that is between rows $(\sigma_r^2)$. Different ICCs include different sources of variance in their denominators and can be used based on which sources are deemed "relevant." All two-way ICCs include residual variance in the denominator $(\sigma_e^2)$ and some also include the variance between columns (e.g., observers) $(\sigma_c^2)$ and the row-by-column interaction effect $(\sigma_rc^2)$. The different ICCs will be discussed next.
+The basic logic of the variance partitioning in an ICC for reliability analysis is that, if reliability is good, then the variance between rows (i.e., objects) should constitute a relatively large amount of the total variance in measurements. Thus, the other sources of variance should constitute a relatively small amount of the total variance. Reliability can be quantified as the proportion of the total "relevant" variance that is between rows $(\sigma_r^2)$. Different ICCs include different sources of variance in their denominators and can be used based on which sources are deemed "relevant." All two-way ICCs include residual variance in the denominator $(\sigma_e^2)$ and some also include the variance between columns (e.g., observers) $(\sigma_c^2)$ and the row-by-column interaction effect $(\sigma_{rc}^2)$. The different ICCs will be discussed next.
 
 #### Types of Two-Way ICCS
 There are four formulations for estimating two-way ICCs. Although the population parameter definitions vary based on whether the column effects are assumed to be random or fixed, the process for calculating the sample estimator is identical in both cases. Thus, we provide the sample estimator formulas that apply to both assumptions and, for illustration, provide only the population parameter definitions for the random effects assumption. Again, the estimate will be identical in numerical value in both cases and only the interpretation of the estimate will vary (i.e., in how generalizable it is).
@@ -22,13 +22,13 @@ As a final note, because all two-way ICCs rely on partitioning the variance and 
 * [ICC_C_1](https://github.com/jmgirard/mReliability/blob/master/ICC_C_1.m) %Calculates the single-score consistency ICC
 * [ICC_C_k](https://github.com/jmgirard/mReliability/blob/master/ICC_C_k.m) %Calculates the average-score consistency ICC
 
-#### Formulas
+#### Sample Formulas
 ***
 $$ICC(A,1) = \frac{MS_R - MS_E}{MS_R + (k - 1)MS_E + \frac{k}{n}(MS_C - MS_E)}$$
 
 $$ICC(A,k) = \frac{MS_R - MS_E}{MS_R + (MS_C - MS_E)/n}$$
 
-$$ICC(C,1) = \frac{}{}$$
+$$ICC(C,1) = \frac{MS_R - MS_E}{MS_R + (k - 1)MS_E}$$
 
 $$ICC(C,k) = \frac{MS_R - MS_E}{MS_R}$$
 ***
