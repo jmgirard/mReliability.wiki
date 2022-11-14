@@ -35,7 +35,7 @@ $$r_{ik}^\star = \sum_{l=1}^q w_{kl} r_{il}$$
 
 $$p_o = \frac{1}{n'} \sum_{i=1}^{n'} \sum_{k=1}^q \frac{r_{ik} (r_{ik}^\star - 1)}{r_i (r_i - 1)}$$
 
-$$p_c = \frac{1}{q^2} \sum_{k,l} w_kl$$
+$$p_c = \frac{1}{q^2} \sum_{k,l} w_{kl}$$
 
 $$S = \frac{p_o - p_c}{1 - p_c}$$
 ***
