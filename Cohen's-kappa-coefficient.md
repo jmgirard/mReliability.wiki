@@ -6,7 +6,7 @@ The kappa coefficient estimates chance agreement using an individual-distributio
 Zhao et al. (2012) described these assumptions using the following metaphor (in the case of two categories for simplicity). Each rater has an individual "quota" for how many items he or she must assign to each category. He or she then places two sets of marbles into an unshared urn, where each set corresponds to one of the two categories. Each set has a number of marbles corresponding to its category's quota and has its own color. For each item, each rater draws a marble randomly from his or her urn, notes its color, and then puts it back. If both raters drew the same color, then both raters classify that item randomly by classifying it into the category that corresponds to the color that was drawn (without inspecting the item at all). Only if the raters drew different colors would they classify the item deliberately by inspecting the item and comparing its features to the established category membership criteria. Each rater keeps track of the number of items he or she has assigned to each category; whenever a coder reaches his or her quota for a category, he or she stops drawing from the urn and begins classifying all items to the other category in order to meet its quota.
 
 #### History
-Cohen (1960) proposed the kappa coefficient as an alternative to [[Scott's pi coefficient]] for estimating the reliability of two raters using nominal categories. Cohen (1968) then extended the kappa coefficient to accommodate a [[weighting scheme]] and Conger (1980) extended it to accommodate any number of raters. Gwet (2014) fully generalized it to accommodate multiple raters, multiple categories, any [[weighting scheme]], and missing data. It is worth noting that Rogot & Goldberg's (1966) A_2 coefficient is equivalent to Cohen's kappa coefficient.
+Cohen (1960) proposed the kappa coefficient as an alternative to [[Scott's pi coefficient]] for estimating the reliability of two raters using nominal categories. Cohen (1968) then extended the kappa coefficient to accommodate a [[weighting scheme]] and Conger (1980) extended it to accommodate any number of raters. Gwet (2014) fully generalized it to accommodate multiple raters, multiple categories, any [[weighting scheme]], and missing data. It is worth noting that Rogot & Goldberg's (1966) $A_2$ coefficient is equivalent to Cohen's kappa coefficient.
 
 #### MATLAB Functions
 * [mKAPPA](https://github.com/jmgirard/mReliability/blob/master/mKAPPA.m) %Calculates kappa using vectorized formulas
@@ -14,62 +14,62 @@ Cohen (1960) proposed the kappa coefficient as an alternative to [[Scott's pi co
 #### Simplified Formulas
 Use these formulas with two observers and two (dichotomous) categories:
 ***
-![p_o](http://i.imgur.com/9qJE9Ts.png)
+$$p_o = \frac{n_{11} + n_{22}}{n}$$
 
-![p_c](http://i.imgur.com/zYN2hCB.png)
+$$p_c = \left(\frac{n_{1+}}{n}\right) \left(\frac{n_{+1}}{n}\right) + \left(\frac{n_{2+}}{n}\right) \left(\frac{n_{+2}}{n}\right)$$
 
-![kappa](http://i.imgur.com/Oil9hj5.png)
+$$\kappa = \frac{p_o - p_c}{1 - p_c}$$
 ***
-![n_11](http://i.imgur.com/VxfJ5ao.png) is the number of items both raters assigned to category 1
+$n_{11}$ is the number of items both raters assigned to category 1
 
-![n_22](http://i.imgur.com/DbcHAx6.png) is the number of items both raters assigned to category 2
+$n_{22}$ is the number of items both raters assigned to category 2
 
-![n](http://i.imgur.com/DbjBwBh.png) is the total number of items
+$n$ is the total number of items
 
-![n_1+](http://i.imgur.com/GNZ1IrQ.png) is the number of items rater 1 assigned to category 1
+$n_{1+}$ is the number of items rater 1 assigned to category 1
 
-![n_2+](http://i.imgur.com/OMOik6d.png) is the number of items rater 1 assigned to category 2
+$n_{2+}$ is the number of items rater 1 assigned to category 2
 
-![n_+1](http://i.imgur.com/P79bqr1.png) is the number of items rater 2 assigned to category 1
+$n_{+1}$ is the number of items rater 2 assigned to category 1
 
-![n_+2](http://i.imgur.com/fI6BUYZ.png) is the number of items rater 2 assigned to category 2
+$n_{+2}$ is the number of items rater 2 assigned to category 2
 
 ![Contingency Table](http://i.imgur.com/6qySGlq.png)
 
 #### Generalized Formulas
 Use these formulas with multiple raters, multiple categories, and any [[weighting scheme]]:
 ***
-![rstar_ik](http://i.imgur.com/c6LRZyp.png)
+$$r_{ik}^\star = \sum_{l=1}^q w_{kl} r_{il}$$
 
-![p_o](http://i.imgur.com/GN90ZSq.png)
+$$p_o = \frac{1}{n'} \sum_{i=1}^{n'} \sum_{k=1}^q \frac{r_{ik} (r_{ik}^\star - 1)}{r_i (r_i - 1)}$$
 
-![p_gk](http://i.imgur.com/IjSPFoJ.png)
+$$p_{gk} = \frac{n_{gk}}{n_g}$$
 
-![pbar_+k](http://i.imgur.com/GdQItpY.png)
+$$\bar{p}_{+k} = \frac{1}{r} \sum_{g=1}^r p_{gk}$$
 
-![ssq_kl](http://i.imgur.com/dtQKjVu.png)
+$$s_{kl}^2 = \frac{1}{r-1}\left(\sum_{g=1}^r p_{gk}p_{gl} - r \bar{p}_{+k} \bar{p}_{+l}\right)$$
 
-![p_c](http://i.imgur.com/iP67wyr.png)
+$$p_c = \sum_{k,l}^q w_{kl}(\bar{p}_{+k} \bar{p}_{k+} - s_{kl}^2/r)$$
 
-![kappa](http://i.imgur.com/zX4AAf4.png)
+$$\kappa = \frac{p_o - p_c}{1 - p_c}$$
 ***
-![q](http://i.imgur.com/6MhA8GI.png) is the total number of categories
+$q$ is the total number of categories
 
-![w_kl](http://i.imgur.com/x88isgZ.png) is the weight associated with two raters assigning an item to categories ![k](http://i.imgur.com/PvlzGpA.png) and ![l](http://i.imgur.com/hy18WYL.png)
+$w_{kl}$ is the weight associated with two raters assigning an item to categories $k$ and $l$
 
-![r_il](http://i.imgur.com/Flr7Kur.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![l](http://i.imgur.com/hy18WYL.png)
+$r_{il}$ is the number of raters that assigned item $i$ to category $l$
 
-![n'](http://i.imgur.com/7QJesLV.png) is the number of items that were coded by two or more raters
+$n'$ is the number of items that were coded by two or more raters
 
-![r_ik](http://i.imgur.com/DYjTS0U.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to category ![k](http://i.imgur.com/PvlzGpA.png)
+$r_{ik}$ is the number of raters that assigned item $i$ to category $k$
 
-![r_i](http://i.imgur.com/ytPAYtb.png) is the number of raters that assigned item ![i](http://i.imgur.com/BPUEIDh.png) to any category
+$r_i$ is the number of raters that assigned item $i$ to any category
 
-![n_gk](http://i.imgur.com/TkO5k5r.png) is the number of items that rater ![g](http://i.imgur.com/ONT5NZB.png) assigned to category ![k](http://i.imgur.com/PvlzGpA.png)
+$n_{gk}$ is the number of items that rater $g$ assigned to category $k$
 
-![n_g](http://i.imgur.com/d4G2cjf.png) is the number of items that rater ![g](http://i.imgur.com/ONT5NZB.png) assigned to any category
+$n_g$ is the number of items that rater $g$ assigned to any category
 
-![r](http://i.imgur.com/dfUuvFp.png) is the total number of raters
+$r$ is the total number of raters
 
 #### References
 1. Cohen, J. (1960). A coefficient of agreement for nominal scales. _Educational and Psychological Measurement, 20_(1), 37–46.
