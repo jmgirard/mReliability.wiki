@@ -45,11 +45,11 @@ $$p_o = \frac{1}{n'} \sum_{i=1}^{n'} \sum_{k=1}^q \frac{r_{ik} (r_{ik}^\star - 1
 
 $$p_{gk} = \frac{n_{gk}}{n_g}$$
 
-$$\bar{p}_{+k} = \frac{1}{r} \sum_{g=1}^r p_{gk}$$
+$${\bar{p}}_{+k} = \frac{1}{r} \sum_{g=1}^r p_{gk}$$
 
-$$s_{kl}^2 = \frac{1}{r-1}\left(\sum_{g=1}^r p_{gk}p_{gl} - r \bar{p}_{+k} \bar{p}_{+l}\right)$$
+$$s_{kl}^2 = \frac{1}{r-1}\left(\sum_{g=1}^r p_{gk} p_{gl} - r {\bar{p}}_{+k} {\bar{p}}_{+l}\right)$$
 
-$$p_c = \sum_{k,l}^q w_{kl}(\bar{p}_{+k} \bar{p}_{k+} - s_{kl}^2/r)$$
+$$p_c = \sum_{k,l}^q w_{kl}({\bar{p}}_{+k} {\bar{p}}_{k+} - s_{kl}^2/r)$$
 
 $$\kappa = \frac{p_o - p_c}{1 - p_c}$$
 ***
