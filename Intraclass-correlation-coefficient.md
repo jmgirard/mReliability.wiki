@@ -12,7 +12,7 @@ The ICC formulations differ based on whether they describe the reliability of si
 
 The ICC formulations also differ based on whether they describe the consistency or the absolute agreement of the measurements from different providers. Absolute agreement is a stricter requirement than consistency and will typically have a lower ICC value. One way to understand the difference between the two is to think about the model of equivalence they require. Pearson's $r$ is a "linearity" index that quantifies the extent to which one measure $y$ relates to another measure $x$ by a linear transformation (i.e., $y=ax+b$). A consistency ICC is an "additivity" index that quantifies the extent to which one measure $y$ relates to another measure $x$ by the addition of some constant (i.e., $y=x+b$). Finally, an absolute agreement ICC is an "agreement" index that quantifies the extent to which one measure $y$ relates to another measure $x$ without any transformation (i.e., $y=x$). The choice to use a consistency ICC or an absolute agreement ICC should be determined by what type of analysis will be used and whether this analysis is sensitive to the addition of a constant. If measurement providers are meant to be fully interchangeable, an absolute agreement ICC is the most appropriate. In most cases, I recommend that both a consistency ICC and an absolute agreement ICC be calculated and interpreted.
 
-The formulas for estimating ICCs provided in the next section make use of the mean squares from a two-way Analysis of Variance (ANOVA): a mean square for rows ($MS_R$), a mean square for columns ($MS_C$), and a residual mean square traditionally referred to as mean square error ($MS_E$). The expected mean square for $MS_E$ estimates the combined row-by-column interaction and error variance.
+The formulas for estimating ICCs provided in the next section make use of the mean squares from a two-way Analysis of Variance (ANOVA): a mean square for rows $(MS_R)$, a mean square for columns $(MS_C)$, and a residual mean square traditionally referred to as mean square error $(MS_E)$. The expected mean square for $MS_E$ estimates the combined row-by-column interaction and error variance.
 
 As a final note, because all two-way ICCs rely on partitioning the variance and dividing the rows-variance by the total relevant variance, they tend to be very small when the rows-variance is also small. Put another way, it is almost impossible to achieve a high ICC score in the absence of between-rows (i.e., between-objects) variance. Thus, it is imperative to structure data collection in such a way to ensure that adequate between-objects variance occurs. Otherwise, some alternative to the ICC must be used.
 
@@ -25,8 +25,11 @@ As a final note, because all two-way ICCs rely on partitioning the variance and 
 #### Population Formulas
 ***
 $$ICC(A,1) = \frac{\sigma_r^2}{\sigma_r^2 + \sigma_c^2 + \sigma_{rc}^2}$$
+
 $$ICC(A,k) = \frac{\sigma_r^2}{\sigma_r^2 + (\sigma_c^2 + \sigma_{rc}^2) / k}$$
+
 $$ICC(C,1) = \frac{\sigma_r^2}{\sigma_r^2 + \sigma_{rc}^2}$$
+
 $$ICC(C,k) = \frac{\sigma_r^2}{\sigma_r^2 + \sigma_{rc}^2 / k}$$
 ***
 
