@@ -26,7 +26,7 @@ $n_{22}$ is the number of items that both raters assigned to category 2
 #### Extended Formulas
 Use this formula with multiple raters, multiple categories, and missing data:
 ***
-$$SA_k = \frac{\sum_{i=1}^{n'} r_{ik} (r_{ik} - 1)}{\sum_{i=1}^{n'} r_{ik} (r_i - 1)}$$
+$$SA_k = \frac{ \sum_{i=1}^{n'} r_{ik} (r_{ik} - 1) }{ \sum_{i=1}^{n'} r_{ik} (r_i - 1) }$$
 ***
 $n'$ is the number of items that were coded by two or more raters
 
