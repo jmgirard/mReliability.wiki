@@ -38,7 +38,7 @@ Use these formulas with multiple raters, multiple categories, and any [[weightin
 ***
 $$r_{ik}^\star = \sum_{l=1}^q w_{kl} r_{il}$$
 
-![p'_o](https://imgur.com/RjmAfdg.png)
+$$p'_o = \frac{1}{n'} \sum_{i=1}^{n'} \sum_{k=1}^q \frac{r_{ik} (r_{ik}^\star - 1)}{r_i (r_i - 1)}$$
 
 $$\bar r = \frac{1}{n'} \sum_{i=1}^{n'} r_i$$
 
